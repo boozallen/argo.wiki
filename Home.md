@@ -1,3 +1,2 @@
-![](https://lh3.googleusercontent.com/proxy/pHnml2qtteXDN8AmWS3cQROcVQoClgzV7DBSbSqNdn7mTr6W5XvTrRVDFC4qBf_P7rlmpHEE6zkIR4HQvmsAtJwCjeBdnaU1Ek3ykWBTw7mrTDhPIaOVtkyxMtNGGZY-IMdNgCJpD1hnD-J2CEPApSFEFOeMYWN6T_AJSq-M61XkVTmJcCuvfvzAO4nJ5ATLU1FHzEfnbGDhtHNX=w5000-h5000)
-
+![](https://github.com/boozallen/argo/blob/master/ArgoSignature-Logo_Smaller.png?raw=true)
 This page provides ARGO Documentation
