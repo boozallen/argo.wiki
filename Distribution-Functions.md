@@ -54,4 +54,4 @@ _Max_ is the right endpoint of the interval where values can land
 
 When _Alpha_ and _Beta_ are both greater than 1, the distribution is concentrated in the middle of the interval, and the distribution resembles most natural situations.
 
-<div style="text-align:center"><img src="https://github.com/boozallen/argo/wiki/images/rtaBeta.png"></div>
+<div align="center"><img src="https://github.com/boozallen/argo/wiki/images/rtaBeta.png"></div>
