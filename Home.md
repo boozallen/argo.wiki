@@ -1,4 +1,4 @@
-->![](https://github.com/boozallen/argo/blob/master/ArgoSignature-Logo_Smaller.png?raw=true)<-
+![](https://github.com/boozallen/argo/blob/master/ArgoSignature-Logo_Smaller.png?raw=true)
 
 ***
 
