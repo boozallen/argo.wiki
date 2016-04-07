@@ -1,7 +1,7 @@
 # TOC
-[Distribution Functions](#distributionFunctions)
+* [Distribution Functions](#distribution-functions)
 
-<a name="distributionFunctions"/>
+
 # Distribution Functions
 An uncertain element in your model may take on range of possible values: some more likely, some less likely.  When you enter this variable into Argo, you choose its probability distribution function from the wide selection of Argo distribution functions.  Although the cell on your spreadsheet displays a single number, the distribution represents a large sample of possible values that the simulation will produce.  The available distributions in Argo can take on many shapes and to represent the real-world system you are modeling.
 
