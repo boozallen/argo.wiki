@@ -1,12 +1,12 @@
-# TOC
+# Distribution Functions
+An uncertain element in your model may take on range of possible values: some more likely, some less likely.  When you enter this variable into Argo, you choose its probability distribution function from the wide selection of Argo distribution functions.  Although the cell on your spreadsheet displays a single number, the distribution represents a large sample of possible values that the simulation will produce.  The available distributions in Argo can take on many shapes and to represent the real-world system you are modeling.
+
+**Table of Contents**
 * [Distribution Functions](#distribution-functions)
   * [Defining a Distribution](#defining-a-distribution)
   * [Distribution Val Functions](#distribution-val-functions)
   * [Distribution Return Values](#distribution-return-values)
   * [Continuous Distribution Types](#continuous-distribution-types)
-
-# Distribution Functions
-An uncertain element in your model may take on range of possible values: some more likely, some less likely.  When you enter this variable into Argo, you choose its probability distribution function from the wide selection of Argo distribution functions.  Although the cell on your spreadsheet displays a single number, the distribution represents a large sample of possible values that the simulation will produce.  The available distributions in Argo can take on many shapes and to represent the real-world system you are modeling.
 
 ## Defining a Distribution
 You can enter an Argo distribution in several ways.  First, you may type the function directly into the cell.  This method offers no description of the distribution, so use it only if you are familiar with the order of the parameters.  Second, you may use the Excel Function Wizard, where the distributions are described and the parameters are listed by name. Third, you may select **Distribution** from the Argo tab, which shortcuts to the appropriate menu in the Excel Function Wizard method.  Below are more detailed instructions for each of these three methods.
