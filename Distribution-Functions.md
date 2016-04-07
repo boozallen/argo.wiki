@@ -1,6 +1,9 @@
 # TOC
 * [Distribution Functions](#distribution-functions)
-
+  * [Defining a Distribution](#defining-a-distribution)
+  * [Distribution Val Functions](#distribution-val-functions)
+  * [Distribution Return Values](#distribution-return-values)
+  * [Continuous Distribution Types](#continuous-distribution-types)
 
 # Distribution Functions
 An uncertain element in your model may take on range of possible values: some more likely, some less likely.  When you enter this variable into Argo, you choose its probability distribution function from the wide selection of Argo distribution functions.  Although the cell on your spreadsheet displays a single number, the distribution represents a large sample of possible values that the simulation will produce.  The available distributions in Argo can take on many shapes and to represent the real-world system you are modeling.
@@ -30,6 +33,10 @@ Please, note that every distribution has to be defined in its own cell, so that 
 
 MORE CONTENT HERE
 
+## Distribution Val Functions
+
+## Distribution Return Values
+
 ## Continuous Distributions Types
 All probability distributions can be classified as discrete probability distributions or as continuous probability distributions, depending on whether they define probabilities associated with discrete variables or continuous variables.
 
@@ -47,4 +54,4 @@ _Max_ is the right endpoint of the interval where values can land
 
 When _Alpha_ and _Beta_ are both greater than 1, the distribution is concentrated in the middle of the interval, and the distribution resembles most natural situations.
 
-![rtaBeta](https://github.com/boozallen/argo/wiki/images/rtaBeta.png)
+<center>![rtaBeta](https://github.com/boozallen/argo/wiki/images/rtaBeta.png)</center>
