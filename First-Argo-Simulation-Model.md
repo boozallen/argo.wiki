@@ -10,11 +10,19 @@ The monthly operating cost for this business includes:
 * Variable Costs (e.g. Gasoline, Cost of Units Sold)
 
 **Table of Contents**
+* [Introduction](#introduction)
 * [Identifying Uncertainty Associated with Model Inputs](#identifying-uncertainty-associated-with-model-inputs)
 * [Building a Simple Model](#building-a-simple-model)
 * [Building a Simulation Model with Argo](#building-a-simulation-model-with-argo)
   * [Defining Probability Distributions](#defining-probability-distributions)
   * [Defining Uncertain Results](#defining-uncertain-results)
+  * [Running a Simulation](#running-a-simulation)
+* [Model Analysis](#model-analysis)
+  * [OP Functions](#op-functions)
+  * [Analysis Wizard](#analysis-wizard)
+  * [Sensitivity](#sensitivity)
+  * [Embed Charts](#embed-charts)
+  * [Embed Tables](#embed-tables)
 
 ## Introduction
 The user-friendly Argo interface makes building a new simulation model very straightforward. You start by identifying all the variables necessary to calculate the final results. From these, you identify which variables are uncertain, and use the appropriate distribution function to calculate their uncertainty. Your final results will reflect these distributions and will allow you to use Argo to perform analysis.
@@ -114,39 +122,31 @@ You can find all of the Argo **OP** functions by typing `=op` into a blank cell 
 <div align="center"><img src="https://github.com/boozallen/argo/wiki/images/simplemodel/opFunctions.png"></div>
 
 ### Analysis Wizard
-The Control Panel is an Argo feature that provides ease of access to uncertain variables in your model. If you do not see the Control Panel along the right side of Excel, go to the Argo tab in the ribbon and select Control Panel.
+The Analysis Wizard allows for inspection of the uncertain distributions and results for the simulation runs.
 
-To get to the results on Gross Profit, we will go to the tree view on the Control Panel and click the “+” to expand the Simulation node, then the Results node, then the Argo worksheet and Row 25 nodes. Then, by double clicking on D25 a popup window of Argo’s Analysis Wizard will appear on your screen as seen below. (This can also be accessed by selecting Analysis Wizard in the Argo tab in the ribbon).
+For example, to get to the results on Gross Profit, click on Analysis Wizard Results and in the resulting pop-up check either `D25` or `Argo` (to select all of the results).
 
+<div align="center"><img src="https://github.com/boozallen/argo/wiki/images/simplemodel/AnalysisWizardResults.png"></div>
 
+The tabs on the Analysis Wizard allow you to view the following plots: Probability Density Function, Cumulative Distribution Function, and a Reverse Cumulative Distribution Function.
 
+<div align="center"><img src="https://github.com/boozallen/argo/wiki/images/simplemodel/analysisPDF.png"></div>
 
-The tabs on the Analysis Wizard allow you to view plots: Probability Density Function, Cumulative Distribution Function, Reverse Cumulative Distribution Function, a Box Plot of the values, and a Sensitivity Analysis.
+The Analysis Wizard can also give us a numerical summary of the statistics of the distribution. On the right side of the wizard, you will find a single button (arrow embedded in a circle) that expands the right side of the chart.
 
-The analysis wizard can also give us a numerical summary of the statistics of the distribution. On the right side of the wizard, you will find 3 buttons circled below.
+<div align="center"><img src="https://github.com/boozallen/argo/wiki/images/simplemodel/analysisStatistics.png"></div>
 
+The side panel contains three tabs with detailed options:
+* **Stats** - the first tab provides basic and advanced statistics (e.g. mean, standard deviation, variance, skewness, range, etc.) on the variable, in this case the result in `D25`
+* **Percentile Table** - the second tab provides a table of percentiles and the option to select a percentile (e.g. 80th percentile) and have a marker appear on the distribution plot
+* **Options** - the third tab provides access to options for customizing the plots
 
-
-
-The topmost of these buttons will give you access to the uncertain variable statistics, including mean, standard deviation, variance, skewness, range, etc.
-
-
-
-The middle button will provide access to a percentile table of the uncertain variable.
-
-
-
-The third button will provide access to options for customizing the Analysis Wizard  Probability Density, Cumulative Distribution, Reverse Cumulative Distribution.
-
-
-
-These 3 buttons are available on the right hand side for Probability Density, Cumulative Distribution, Reverse Cumulative Distribution, and Box Plot. We will now take a look at how to use the Sensitivity Analysis tab in the Analysis Wizard.
-
-The Sensitivity Analysis allows us to view the factors influencing our selected variable. In this instance, since we are looking at cell D25, we will be looking at the sensitivity of other distributions and variables on Gross Profit. Within the Analysis Wizard, select the Sensitivity tab as shown below.
-
+### Sensitivity
+The Sensitivity Analysis allows us to view the factors influencing our selected variable. 
  
 
 Here, we can see that the most correlated distribution to Gross Profit with correlation coefficient .851 is located in cell D21, which is # of units sold. Hovering over the blue bar for D21, on the left hand side we see a scatter plot for representing correlations between Gross Profit and # of units sold. Note that your correlation coefficients might be slightly different.
 
-### Embedded Charts
+### Embed Charts
 
+### Embed Tables
