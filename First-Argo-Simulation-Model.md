@@ -88,3 +88,65 @@ To run the simulation, go to the Argo tab in the Excel ribbon and select **Simul
 <div align="center"><img src="https://github.com/boozallen/argo/wiki/images/simplemodel/runSimulation.png"></div>
 
 When the simulation is finished, the model will reflect updated values. 
+
+## Model Analysis
+Now that we have created simulation of our model, we can perform statistical analysis. We do so by analyzing statistical parameters that Argo produced during the simulation. We discuss three ways of performing analysis in this section:
+
+* Argo’s [OP functions](#op-functions) which allow manual access to data produced by Argo and its statistical parameters via Excel formulas.
+* Argo’s [Analysis Wizard](#analysis-wizard) feature which provides a visual and quantitative representation of the data produced by Argo in an interactive review window.
+* Argo’s [Embedded Charts](#embedded-charts) feature which allows Excel charts to be embedded directly into worksheets.
+
+### OP Functions
+As we mentioned in [Model Analysis](#model-analysis), Argo’s OP functions allow the user to access the data produced by Argo during the simulation and its statistical parameters. The most basic function, Op, pulls the values from a simulation. Using the format `=Op()`, you can access as many values as you have simulated. We call each sampling of a distribution a trial. In our simulation we have produced 1000 trials for each distribution and thus for each result as well. Note that 1000 trials per simulation is the default value. It can be changed by going to **Argo → Options → Simulation Preferences**.
+
+To access some values that were produced by _Gross Profit_ in Cell `D25`, we will select some cells (10 in this example) and type in `=Op(D25)`. Because we are looking at an array, rather than just pressing enter, we will press **Ctrl-Shift-Enter**, and voila:
+
+<div align="center"><img src="https://github.com/boozallen/argo/wiki/images/simplemodel/opD25results.png"></div>
+
+The figure above shows the first 10 values out of 1000 trials that were calculated for Gross Profit. Your numbers will not be the exact same as the ones shown here because each simulation is different, but they will all be within the parameters you defined based on the all the variables in the model.
+
+Most of the time we are interested in statistical parameters of the data that Argo produces. These parameters could also be accessed via OP functions. Most of the time we would like to see the average value of the data. We access it by writing `=OpAVERAGE(D25)` into the cell as shown below.
+
+<div align="center"><img src="https://github.com/boozallen/argo/wiki/images/simplemodel/opAverageD26.png"></div>
+
+You can find all of the Argo **OP** functions by typing `=op` into a blank cell and using Excel's formula IntelliSense feature.
+
+<div align="center"><img src="https://github.com/boozallen/argo/wiki/images/simplemodel/opFunctions.png"></div>
+
+### Analysis Wizard
+The Control Panel is an Argo feature that provides ease of access to uncertain variables in your model. If you do not see the Control Panel along the right side of Excel, go to the Argo tab in the ribbon and select Control Panel.
+
+To get to the results on Gross Profit, we will go to the tree view on the Control Panel and click the “+” to expand the Simulation node, then the Results node, then the Argo worksheet and Row 25 nodes. Then, by double clicking on D25 a popup window of Argo’s Analysis Wizard will appear on your screen as seen below. (This can also be accessed by selecting Analysis Wizard in the Argo tab in the ribbon).
+
+
+
+
+The tabs on the Analysis Wizard allow you to view plots: Probability Density Function, Cumulative Distribution Function, Reverse Cumulative Distribution Function, a Box Plot of the values, and a Sensitivity Analysis.
+
+The analysis wizard can also give us a numerical summary of the statistics of the distribution. On the right side of the wizard, you will find 3 buttons circled below.
+
+
+
+
+The topmost of these buttons will give you access to the uncertain variable statistics, including mean, standard deviation, variance, skewness, range, etc.
+
+
+
+The middle button will provide access to a percentile table of the uncertain variable.
+
+
+
+The third button will provide access to options for customizing the Analysis Wizard  Probability Density, Cumulative Distribution, Reverse Cumulative Distribution.
+
+
+
+These 3 buttons are available on the right hand side for Probability Density, Cumulative Distribution, Reverse Cumulative Distribution, and Box Plot. We will now take a look at how to use the Sensitivity Analysis tab in the Analysis Wizard.
+
+The Sensitivity Analysis allows us to view the factors influencing our selected variable. In this instance, since we are looking at cell D25, we will be looking at the sensitivity of other distributions and variables on Gross Profit. Within the Analysis Wizard, select the Sensitivity tab as shown below.
+
+ 
+
+Here, we can see that the most correlated distribution to Gross Profit with correlation coefficient .851 is located in cell D21, which is # of units sold. Hovering over the blue bar for D21, on the left hand side we see a scatter plot for representing correlations between Gross Profit and # of units sold. Note that your correlation coefficients might be slightly different.
+
+### Embedded Charts
+
