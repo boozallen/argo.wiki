@@ -2,15 +2,20 @@
 This page walks through how to obtain a copy of Argo and get it setup and configured.
 
 **Table of Contents**
-* [Obtain a Copy](#obtain-a-copy)
+* [GET ARGO](#get-argo)
+* [Watch How-To Video](#watch-how-to-video)
 * [Setup](#setup)
    * [Save XLL](#save-xll)
    * [Open Excel](#open-excel)
    * [Open Add-in Manager](#open-add-in-manager)
    * [Select and Load ArgoXLL](#select-and-load-argoxll)
-* [View Developer Tab](#view-developer-tab)
+   * [Successfully Loaded](#successfully-loaded)
+* [Load Developer Tab](#load-developer-tab)
 
-##Obtain a Copy
+##Watch How-To Video
+
+
+##GET ARGO
 If you don't have a copy yet just send an e-mail to [getargo@bah.com](mailto:getargo@bah.com) and you'll receive a link to download the file shortly. If you don't see a copy you might want to check your spam/junk folder.
 
 ##Setup
@@ -24,7 +29,7 @@ Open a new blank workbook in Excel
 <div align="center"><img src="https://github.com/boozallen/argo/wiki/images/open-excel.png"></div>
 
 ###Open Add-In Manager
-Click on the developer ribbon (at top of Excel) and then click the Add-Ins button. _Don't see the developer ribbon?_  Click here to add the developer ribbon.
+Click on the developer ribbon (at top of Excel) and then click the Add-Ins button. _Don't see the developer ribbon?_  Here's [how to load the developer ribbon](#view-developer-tab).
 
 <div align="center"><img src="https://github.com/boozallen/argo/wiki/images/load-argoxll.png"></div>
 
@@ -38,7 +43,7 @@ You should see a new ARGO ribbon tab at the top indicating that ARGO successfull
 
 <div align="center"><img src="https://github.com/boozallen/argo/wiki/images/argoxll-successfully-loaded.png"></div>
 
-##View Developer Tab
+##Load Developer Tab
 To show the Developer tab click on **File** tab and choose **Options** at the bottom. The Options dialog box should open. On the left-hand side of the **Options** dialog box, choose **Customize Ribbon**. On the right-hand side in the list of **Main Tabs** check the box next to **Developer** and click **OK**.
 
-
+<div align="center"><img src="https://github.com/boozallen/argo/wiki/images/load-developer-tab.png"></div>
