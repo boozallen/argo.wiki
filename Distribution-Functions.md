@@ -65,8 +65,59 @@ It is **incorrect** to do any other operations in the same cell where a distribu
 <div align="center"><img src="https://github.com/boozallen/argo/wiki/images/multiply-distributions-wrong.png"></div>
 
 ## Distribution Val Functions
+Each RealTime Analytics distribution function has its own purposes and its own parameters.  There are also **optional** parameters common to all distributions, which the user may list after the distribution-specific parameters: _Val Functions_. Within the formula for each distribution, after the mandatory parameters are inputted, these functions can increase the functionality of a distribution. Below, each val function is described in detail.  
+
+**valLIKELIHOOD**
+
+This function defines the probability of occurrence for a distribution. The probability is a number between 0 and 1 (inclusive), with the default being 1. When this function is added to the parameters, the simulation will either generate a number based on the distribution and other parameters, or (if the probability is less than 1) the simulation may generate a 0 to denote that the event did not occur. Therefore, if the probability of occurrence is set to 0, the simulation will only generate 0 for each simulated trial. If it is .5 (50% probability of occurrence), around half of the trials will be 0 and the other half will be values based on the distribution.
+
+Example:  `=rtaBeta(2,5,0,1,valLikelihood(.75))`
+
+**valLOWERBOUND**
+
+This function defines the lower truncation threshold for a distribution. In other words, a distribution will not simulate a value below the set lower bound. The lower bound can be any value in a distribution's domain (accepted values). For instance, the log-normal distribution accepts values greater than or equal to 0, thus including any value less than 0 for valLowerBound for the log-normal distribution will give the #VALUE! Error.
+
+Example:  `=rtaNormal(0,1,valLowerBound(-2))
+      =rtaNormal(0,1,valLowerBound(-2),valUpperBound(2))`
+
+**valNAME**
+
+This function names a distribution or result so that it can more easily be organized and found within the control panel. Any combination of words, spaces, numbers, or symbols can be used to create the name. All you need to do is type =valNAME(“ Blank “). Don’t forget the quotation marks!
+
+Example:  `=rtaLognormal(10,1,valName(“Risk1”))
+      =rtaResult(SUM(A1:A5),valName(“Total Cost”))`
+
+**valPOINTESTIMATE**
+
+This function specifies what value is shown within excel. Because distributions are built of a large sample of data and change dynamically in Argo, it is very difficult to keep a neat and uniform worksheet in the model. Point estimate solves this problem by placing a single value to represent the cell value at all times. The below example will show 0.7 in the cell instead of showing a trial from the simulation.
+
+Example:  `=rtaExponential(0.7,valPointEstimate(0.7))`
+
+**valSHIFT**
+
+This function defines a shift parameter that can shift all of the distribution samples. This allows you to maintain the same distribution while shifting output to the appropriate one for the respective model.  The example below will have a distribution with a mean of 100.
+
+Example:  `=rtaNormal(0,1,valShift(100))`
+
+**valUPPERBOUND**
+
+This function defines the upper truncation threshold for a distribution. In other words, a distribution will not simulate a value above the set upper bound. The upper bound can be any value and can be applied in a number of facets including cost and sale price forecasting.
+
+Example:  `=rtaNormal(0,1,valUpperBound(2))
+      =rtaNormal(0,1,valLowerBound(-2),valUpperBound(2))`
 
 ## Distribution Return Values
+Similar to the **valPOINTESTIMATE** function, you can have each distribution in the workbook to display a point estimate at all times.  The default setting will display a random trial each time the worksheet is recalculated.  
+
+On the Argo ribbon, select **Options** and select the **Cell Preferences** tab as shown below.  
+
+<div align="center"><img src="https://github.com/boozallen/argo/wiki/images/options-cellpreferences.png"></div>
+
+Under the section labeled "Distribution Return Values" select the drop down menu to select which value you want to be returned.
+
+You can select to have the a Random Sample trial to be displayed (this is the default), mean, median, or mode.  
+
+Note: the valPOINTESTIMATE will take precedence over the Distribution Return Values setting, i.e. if you set the Value Returned to **Mode** and a distribution set to `=rtaNormal(0,1,valPOINTESTIMATE(1))` the cell will return a 1 rather than the mode, which in this distribution would be 0.
 
 ## Continuous Distributions Types
 All probability distributions can be classified as discrete probability distributions or as continuous probability distributions, depending on whether they define probabilities associated with discrete variables or continuous variables.
@@ -201,3 +252,78 @@ Parameters:
 * _Scale_ is a positive number that stretches the distribution outward
 
 <div align="center"><img src="https://github.com/boozallen/argo/wiki/images/rtaWeibull.png"></div>
+
+## Discrete Distribution Types
+All probability distributions can be classified as discrete probability distributions or as continuous probability distributions, depending on whether they define probabilities associated with discrete variables or continuous variables.
+
+This section focuses on discrete probability distributions.  A discrete probability distribution represents a countable number of values.
+
+### rtaBernoulli
+This function defines a _Bernoulli distributio_n in the selected cell. The Bernoulli distribution (sometimes called the “Yes-No” distribution) is a discrete, all-or-nothing probability distribution. With probability Probability, it takes on a value, _Impact_. With probability 1 – _Probability_, it takes on the value 0.
+
+Parameters:
+* _Impact_ is numeric value of the impact of the Bernoulli distribution
+* _Probability_, between 0 and 1, denotes the probability that the impact will occur
+
+<div align="center"><img src="https://github.com/boozallen/argo/wiki/images/rtaBernoulli.png"></div>
+
+### rtaBinomial
+This function defines a _binomial distribution_ in the selected cell.  The binomial distribution is a discrete probability distribution representing the likely number of successes among a number of independent yes-no trials.  Each trial has the same _Probability_ of success.  Compare with hypergeometric distribution.
+
+Parameters:
+* _Trials_ gives the number of independent trials
+* _Probability_ is the likelihood (between 0 and 1) that any given trial succeeds
+
+<div align="center"><img src="https://github.com/boozallen/argo/wiki/images/rtaBinomial.png"></div>
+
+### rtaCategorical
+This function defines a _categorical distribution_ in the selected cell.  The categorical distribution is a customized discrete probability distribution.  The user specifies some number of possible outcome values, and assigns to each value a weight that determines its relative probability of occurring.
+
+Parameters:
+_Value – Weight Pairs_ is a bracketed list (“array”) of the outcomes and their weights, in the form {value, weight, value, weight…}.  Alternatively, _Value – Weight Pairs_ may reference a table.  Since the weights represent relative probabilities, they need not sum to 1.
+
+<div align="center"><img src="https://github.com/boozallen/argo/wiki/images/rtaCategorical.png"></div>
+
+### rtaGeometric
+This function defines a _geometric distribution_ in the selected cell.  The geometric distribution is a discrete probability distribution concerned with the number of failed trials that precede a successful one.  If each trial is independent with the same probability of success, and trials continue until one succeeds, then the geometric distribution predicts how many failures come first.
+
+Parameters:
+* _Probability_ is the likelihood of success on each trial.
+
+<div align="center"><img src="https://github.com/boozallen/argo/wiki/images/rtaGeometric.png"></div>
+
+### rtaHypergeometric
+This function defines a _hypergeometric distribution_ in the selected cell.  The hypergeometric distribution is a discrete probability distribution representing the likely number of successes when trials are conducted without replacement on population whose members can be classified into two categories.  The hypergeometric distribution differs from the binomial distribution because the tested members are distinct: they are drawn without replacement.
+
+Parameters:
+* _Successes_ is the number of potential successes in the Population.  If one of these members is tried, the result will be a success.
+* _Trials_ is the number of members drawn and tested.
+* _Population_ is the total number of members from which the sample is drawn.
+
+<div align="center"><img src="https://github.com/boozallen/argo/wiki/images/rtaHypergeometric.png"></div>
+
+### rtaNegBinomial
+This function defines a _negative binomial distribution_ in the selected cell.  The negative binomial distribution is a discrete distribution that measures the expected number of failures before a certain number of successes are achieved, in a situation where each independent trial has the same probability of success.
+
+Parameters:
+* _Successes_ is the number that, until that many successes are achieved, we count the failures
+* _Probability_ is the likelihood of success on any of the independent trials.
+
+<div align="center"><img src="https://github.com/boozallen/argo/wiki/images/rtaHypergeometric.png"></div>
+
+### rtaPoisson
+This function defines a _Poisson distribution_ in the selected cell.  The Poisson distribution is a discrete probability distribution with a strict lower bound at 0.  In some situations, events occur at a regular average rate, yet independent of the last event.  The Poisson distribution represents the number of these events that will occur in a fixed time interval.
+
+Parameters:
+* _Rate_ is the expected number of events in the interval, based on the known average rate.  It is also the mean of the distribution.
+
+<div align="center"><img src="https://github.com/boozallen/argo/wiki/images/rtaPoisson.png"></div>
+
+### rtaUniformDiscrete
+This function defines a _uniform discrete distribution_ in the selected cell.  The uniform discrete distribution is a probability distribution that returns each of the integers in its range with equal likelihood.
+
+Parameters:
+* _Min_ is a limit that no value can fall below
+* _Max_ is a limit that no value can fall above
+
+<div align="center"><img src="https://github.com/boozallen/argo/wiki/images/rtaUniformDiscrete.png"></div>
