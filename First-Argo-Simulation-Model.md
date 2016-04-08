@@ -58,7 +58,7 @@ To create a dynamic and more accurate model, we will use Argo to simulate our un
 
 As mentioned in section [Identifying Uncertainty Associated with Model Inputs](#identifying-uncertainty-associated-with-model-inputs) we will use triangular distribution to model all of our uncertain input variables. Triangular distribution is determined by three parameters: lower bound, mode, and upper bound. Note that distribution type and parameters for each of the uncertain variables are contained in the table to the right of the main input table.
 
-Now, we will create a **triangular distribution** to determine gasoline cost. First, select cell D13 (the cell where distribution will be assigned). Then go to the Argo tab in the Excel ribbon and select **Distribution -> Continuous -> Triangular** as shown below.
+Now, we will create a **triangular distribution** to determine gasoline cost. First, select cell D13 (the cell where distribution will be assigned). Then go to the Argo tab in the Excel ribbon and select **Distribution → Continuous → Triangular** as shown below.
 
 <div align="center"><img src="https://github.com/boozallen/argo/wiki/images/simplemodel/selectTriangularDist.png"></div>
 
@@ -72,3 +72,19 @@ We have now defined all of the **uncertain variables** in our model in terms of 
 <div align="center"><img src="https://github.com/boozallen/argo/wiki/images/simplemodel/enterGrossProfitFormula.png"></div>
 
 ### Defining Uncertain Results
+We've defined all uncertain variables that are described by probability distributions as described above, but the quantity we are really interested in is Gross Profit. Gross Profit is defined as Revenue minus Total Costs, so that formula in cell `D25` is `= D23-D18`. To perform risk analysis on Gross Profit, we need to add its formula into the simulation, so that we keep track of how Gross Profit changes as all the distributions it depends on vary. We achieve this by designating cell `D25` as a **Result** via Argo functions. To do so we select cell `D25`. Then, under the Argo tab in the Excel ribbon we select **Result** → **Add Result** as shown below.
+
+<div align="center"><img src="https://github.com/boozallen/argo/wiki/images/simplemodel/addResultD25.png"></div>
+
+Notice that cell `D25` now contains formula `=rtaResult(D23-D18)` as shown below. Notice rtaResult function was applied to the entire original formula. A result could also be added into the model manually by typing the `=rtaResult( … )` directly into the appropriate cell, where … stands for the original formula that is to be marked as a Result in the model. Since our model is basic, we do not have any more variables that need to be marked as **Results** in Argo. If you need to add more Results to your model, please repeat the steps described above.
+
+<div align="center"><img src="https://github.com/boozallen/argo/wiki/images/simplemodel/rtaResultD25.png"></div>
+
+### Running a Simulation
+Now we have defined all of uncertain variables in our model and we are ready to perform the simulation. During the simulation, Argo generates many (usually thousands) random samples of each distribution and stores these values in corresponding arrays. Moreover, Argo computes and stores arrays of values for all values marked as rtaResults. For all of the arrays that are collected, Argo computes and stores various statistical parameters of the data which allows to perform extensive risk analysis of the model.
+
+To run the simulation, go to the Argo tab in the Excel ribbon and select **Simulate**.
+
+<div align="center"><img src="https://github.com/boozallen/argo/wiki/images/simplemodel/runSimulation.png"></div>
+
+When the simulation is finished, the model will reflect updated values. 
