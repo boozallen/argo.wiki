@@ -21,7 +21,7 @@ An uncertain element in your model may take on range of possible values: some mo
     * [rtaTriGen](#rtatrigen)
     * [rtaUniform](#rtauniform)
     * [rtaWeibull](#rtaweibull)
-  * [Discrete Distribution Functions](#discrete-distribution-functions)
+  * [Discrete Distribution Types](#discrete-distribution-types)
     * [rtaBernoulli](#rtabernoulli)
     * [rtaBinomial](#rtabinomial)
     * [rtaCategorical](#rtacategorical)
