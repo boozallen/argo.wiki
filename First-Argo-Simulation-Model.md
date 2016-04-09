@@ -84,7 +84,8 @@ We've defined all uncertain variables that are described by probability distribu
 
 <div align="center"><img src="https://github.com/boozallen/argo/wiki/images/simplemodel/addResultD25.png"></div>
 
-Notice that cell `D25` now contains formula `=rtaResult(D23-D18)` as shown below. Notice rtaResult function was applied to the entire original formula. A result could also be added into the model manually by typing the `=rtaResult( … )` directly into the appropriate cell, where … stands for the original formula that is to be marked as a Result in the model. Since our model is basic, we do not have any more variables that need to be marked as **Results** in Argo. If you need to add more Results to your model, please repeat the steps described above.
+Notice that cell `D25` now contains formula `=rtaResult(D23-D18)` as shown below. Notice RtaRESULT
+function was applied to the entire original formula. A result could also be added into the model manually by typing the `=rtaResult( … )` directly into the appropriate cell, where … stands for the original formula that is to be marked as a Result in the model. Since our model is basic, we do not have any more variables that need to be marked as **Results** in Argo. If you need to add more Results to your model, please repeat the steps described above.
 
 <div align="center"><img src="https://github.com/boozallen/argo/wiki/images/simplemodel/rtaResultD25.png"></div>
 
