@@ -1,5 +1,4 @@
 <div align="center"><img src="https://github.com/boozallen/argo/wiki/images/logos/ARGO_Official Template_06_Vertical_OneLine_Gray.png"></div>
-
 ---
 
 - [First Simulation Model](https://github.com/boozallen/argo/wiki/First-Argo-Simulation-Model)
