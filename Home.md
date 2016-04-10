@@ -29,3 +29,5 @@ After downloading and saving the Argo `.xll`, open a blank Excel workbook.  From
 
 This will load Argo and an Argo tab will appear on Excel's ribbon.
 
+To disable the Argo add-in follow the same process above to access the Add-Ins dialog box.  Uncheck the checkbox next to Argo.
+
