@@ -17,10 +17,10 @@ After downloading and saving the Argo `.xll`, open a blank Excel workbook.  From
 
 - File > Options to open the Excel Options dialog box
 - Select Add-Ins on the left side of the Excel Options dialog box to open the Add-Ins pane
-- Select `Excel Add-Ins` in the combo box labled __Manage__ at the bottom of the Add-Ins pane
+- Select `Excel Add-Ins` in the combo box labeled __Manage__ at the bottom of the Add-Ins pane
 - Click the button labeled `Go...` to open the Add-Ins dialog box
-- Select the button labeled `Browse` on the Add-Ins dialog box and locate the `Argo.xll` file
-- Click open on the File Dialog Browser
+- Select the button labeled `Browse` on the Add-Ins dialog box to open the File Dialog Browser
+- Locate the Argo `.xll` and click open on the File Dialog Browser to load Argo into the Add-Ins dialog box
 - Check the box next to the Argo Add-In in the Add-Ins dialog box
 
 This will load Argo and an Argo tab will appear on Excel's ribbon.
