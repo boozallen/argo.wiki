@@ -1,5 +1,5 @@
-# Distribution Functions
-An uncertain element in your model may take on range of possible values: some more likely, some less likely.  When you enter this variable into Argo, you choose its probability distribution function from the wide selection of Argo distribution functions.  Although the cell on your spreadsheet displays a single number, the distribution represents a large sample of possible values that the simulation will produce.  The available distributions in Argo can take on many shapes and to represent the real-world system you are modeling.
+# Probability Distributions
+An uncertain element in your model may take on a range of possible values: some more likely, some less likely.  To define uncertain variables in Argo, choose a probability distribution function from the wide selection of Argo distribution functions.  Although cells in the spreadsheet containing distribution functions display a single number, the cell represents a sample of possible values that the simulation will produce.  The available distributions in Argo can take on many shapes to represent the real-world system being modeled.
 
 **Table of Contents**
 * [Distribution Functions](#distribution-functions)
@@ -7,32 +7,32 @@ An uncertain element in your model may take on range of possible values: some mo
   * [Distribution Val Functions](#distribution-val-functions)
   * [Distribution Return Values](#distribution-return-values)
   * [Continuous Distribution Types](#continuous-distribution-types)
-    * [rtaBeta](#rtabeta)
-    * [rtaBetaPERT](#rtabetapert)
-    * [rtaExponential](#rtaexponential)
-    * [rtaGamma](#rtagamma)
-    * [rtaLogistic](#rtalogistic)
-    * [rtaLognormal](#rtalognormal)
-    * [rtaNormal](#rtanormal)
-    * [rtaPareto](#rtapareto)
-    * [rtaStudent](#rtastudent)
-    * [rtaTriangularAlt](#rtatriangularalt)
-    * [rtaTriangular](#rtatriangular)
-    * [rtaTriGen](#rtatrigen)
-    * [rtaUniform](#rtauniform)
-    * [rtaWeibull](#rtaweibull)
+    * [RtaBeta](#rtabeta)
+    * [RtaBetaPERT](#rtabetapert)
+    * [RtaExponential](#rtaexponential)
+    * [RtaGamma](#rtagamma)
+    * [RtaLogistic](#rtalogistic)
+    * [RtaLognormal](#rtalognormal)
+    * [RtaNormal](#rtanormal)
+    * [RtaPareto](#rtapareto)
+    * [RtaStudent](#rtastudent)
+    * [RtaTriangularAlt](#rtatriangularalt)
+    * [RtaTriangular](#rtatriangular)
+    * [RtaTriGen](#rtatrigen)
+    * [RtaUniform](#rtauniform)
+    * [RtaWeibull](#rtaweibull)
   * [Discrete Distribution Types](#discrete-distribution-types)
-    * [rtaBernoulli](#rtabernoulli)
-    * [rtaBinomial](#rtabinomial)
-    * [rtaCategorical](#rtacategorical)
-    * [rtaGeometric](#rtageometric)
-    * [rtaHypergeometric](#rtahypergeometric)
-    * [rtaNegBinomial](#rtanegbinomial)
-    * [rtaPoisson](#rtapoisson)
-    * [rtaUniformDiscrete](#rtauniformdiscrete)
+    * [RtaBernoulli](#rtabernoulli)
+    * [RtaBinomial](#rtabinomial)
+    * [RtaCategorical](#rtacategorical)
+    * [RtaGeometric](#rtageometric)
+    * [RtaHypergeometric](#rtahypergeometric)
+    * [RtaNegBinomial](#rtanegbinomial)
+    * [RtaPoisson](#rtapoisson)
+    * [RtaUniformDiscrete](#rtauniformdiscrete)
 
-## Defining a Distribution
-You can enter an Argo distribution in several ways.  First, you may type the function directly into the cell.  This method offers no description of the distribution, so use it only if you are familiar with the order of the parameters.  Second, you may use the Excel Function Wizard, where the distributions are described and the parameters are listed by name. Third, you may select **Distribution** from the Argo tab, which shortcuts to the appropriate menu in the Excel Function Wizard method.  Below are more detailed instructions for each of these three methods.
+## Defining a Probability Distribution
+You can define an Argo distribution in several ways.  First, you can type the function directly into the cell.  This method offers no description of the distribution, so use it only if you are familiar with the order of the parameters.  Second, you can use the Excel Function Wizard, where the distributions are described and the parameters are listed by name. Third, you can select **Distribution** from the Argo tab, which shortcuts to the appropriate menu in the Excel Function Wizard method.  Below are more detailed instructions for each of these three methods.
 
 * Entering distributions directly into cells
   1. With the Argo add-in installed, select a cell in the workbook.
