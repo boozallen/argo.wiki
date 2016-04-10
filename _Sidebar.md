@@ -1,1 +1,1 @@
-<div align="center"><img src="https://github.com/boozallen/argo/wiki/images/logos/vertical-grey.png"></div>
+<div align="center"><img src="https://github.com/boozallen/argo/wiki/images/logos/ARGO_Official Template_06_Vertical_OneLine_Gray.png.png"></div>
