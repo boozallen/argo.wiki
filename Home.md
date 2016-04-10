@@ -4,3 +4,6 @@ Argo leverages Excel's calculation dependency chain to create dynamic simulation
 
 Resources
 ---
+
+- [Introduction and Download](http://boozallen.github.io/argo)
+- [User Forum](https://groups.google.com/forum/#!forum/argo-users)
