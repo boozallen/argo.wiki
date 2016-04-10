@@ -11,3 +11,4 @@ Argo leverages Excel's calculation dependency chain to create dynamic simulation
 
 Download the latest version of Argo, which is an Excel add-in with the extension `.xll`, from the Argo [Landing Page](http://boozallen.github.io/argo).  Save the `Argo.xll` file to your computer and remember the location.
 
+> It is possible to open the `Argo.xll` file directly via double-click.  This action will launch Excel and provide you the option of enabling Argo for one time use.  However, this must be repeated each time Argo is to be used.  For this reason, this is not the recommended approach for using the add-in.
