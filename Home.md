@@ -13,4 +13,15 @@ Download the latest version of Argo, which is an Excel add-in with the extension
 
 > It is possible to open the `Argo.xll` file directly via double-click.  This action will launch Excel and provide the option of enabling Argo for one-time use.  This must be repeated to use Argo and can complicate the process of opening workbooks; therefore, it is not the recommended approach for enabling the add-in.
 
+After downloading and saving the Argo `.xll`, open a blank Excel workbook.  From within Excel, click:
+
+- File > Options to open the Excel Options dialog box
+- Select Add-Ins on the left side of the Excel Options dialog box to open the Add-Ins pane
+- Select `Excel Add-Ins` in the combo box labled __Manage__ at the bottom of the Add-Ins pane
+- Click the button labeled `Go...` to open the Add-Ins dialog box
+- Select the button labeled `Browse` on the Add-Ins dialog box and locate the `Argo.xll` file
+- Click open on the File Dialog Browser
+- Check the box next to the Argo Add-In in the Add-Ins dialog box
+
+This will load Argo and an Argo tab will appear on Excel's ribbon.
 
