@@ -143,11 +143,26 @@ The side panel contains three tabs with detailed options:
 * **Options** - the third tab provides access to options for customizing the plots
 
 ### Sensitivity
-The Sensitivity Analysis allows us to view the factors influencing our selected variable. 
+The Sensitivity Analysis allows us to view the factors influencing our selected variable. To look at the sensitivity of the Gross Profit, `D25`, relative to the uncertain inputs, select **Sensitivity → Correlation** from the Argo ribbon. Select the Results checkbox and then click on the Analysis Wizard button at the bottom right to generate the sensitivity graph. There are a few options that can be set including the method (Pearson, Spearman), sort order, and graph display options.
  
+<div align="center"><img src="https://github.com/boozallen/argo/wiki/images/simplemodel/sensitivityAnalysisD25.png"></div>
 
-Here, we can see that the most correlated distribution to Gross Profit with correlation coefficient .851 is located in cell D21, which is # of units sold. Hovering over the blue bar for D21, on the left hand side we see a scatter plot for representing correlations between Gross Profit and # of units sold. Note that your correlation coefficients might be slightly different.
+By hovering over the bars you can see the correlation with each variable. Here, we can see that the most correlated distribution to Gross Profit, with correlation coefficient .8439, is `D21`, # of units sold. Note: your correlation coefficients might be slightly different.
 
 ### Embed Charts
+Another analysis option available in Argo is Embed Charts functionality. This option provides the ability to include the data that Argo produced in your workbook in the chart form. To access Embed Charts, click on Embed Charts button as shown below.  Two options will come up: Distribution and Results.
+
+<div align="center"><img src="https://github.com/boozallen/argo/wiki/images/simplemodel/embedChartsButton.png"></div>
+
+**Embed Charts → Results** brings up the following dialog box which allows user to select options they'd like displayed (Frequency, CDF, RCDF and/or a combination chart).  Select all four of the Single chart options and the Multiple chart option and then click the Analysis Wizard button in the bottom-right. Two new worksheets should be added to the workbook. 
+
+<div align="center"><img src="https://github.com/boozallen/argo/wiki/images/simplemodel/embedChartsSelectItems.png"></div>
+
+The first one, `ChartSource-1`, represents the single graphs and if all four options were selected will reflect those 4 charts and corresponding tables reflecting the frequency, CDF, and inverse CDF data used to generate the graphs. The second new worksheet, `ChartSource-2`, represents selecting the Multiple chart option.
+
+<div align="center"><img src="https://github.com/boozallen/argo/wiki/images/simplemodel/embedChartsSingle.png"></div>
 
 ### Embed Tables
+The last analysis option available in Argo is Embed Tables. Similar to Embed Charts, selecting the button provides two options, Distributions and Results. Selecting Results will open a dialog box and after choosing which results to display a new worksheet is added to the workbook. In this example the only result is `D25` and the new worksheet, `TableSource-1` shows summary statistics and percentile values for the Gross Profit, `D25`.
+
+<div align="center"><img src="https://github.com/boozallen/argo/wiki/images/simplemodel/embedTablesExample.png"></div>
