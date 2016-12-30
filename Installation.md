@@ -13,7 +13,7 @@ This page walks through how to obtain a copy of Argo and get it setup and config
 * [Load Developer Tab](#load-developer-tab)
 
 ##Watch How-To Video
-
+[Click here to watch the tutorial](https://www.youtube.com/watch?v=tXVuSnZsV3Q)
 
 ##GET ARGO
 If you don't have a copy yet just send an e-mail to [getargo@bah.com](mailto:getargo@bah.com) and you'll receive a link to download the file shortly. If you don't see a copy you might want to check your spam/junk folder.
