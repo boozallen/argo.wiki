@@ -2,7 +2,7 @@
 This page walks through how to obtain a copy of Argo and get it setup and configured.
 
 **Table of Contents**
-* [GET ARGO](#get-argo)
+* [Get Argo](#get-argo)
 * [Watch How-To Video](#watch-how-to-video)
 * [Setup](#setup)
    * [Save XLL](#save-xll)
@@ -12,11 +12,11 @@ This page walks through how to obtain a copy of Argo and get it setup and config
    * [Successfully Loaded](#successfully-loaded)
 * [Load Developer Tab](#load-developer-tab)
 
+##Get Argo
+If you don't have a copy yet just send an e-mail to [getargo@bah.com](mailto:getargo@bah.com) and you'll receive a link to download the file shortly. If you don't see a copy you might want to check your spam/junk folder.
+
 ##Watch How-To Video
 [Click here](https://www.youtube.com/watch?v=tXVuSnZsV3Q) to watch the tutorial.
-
-##GET ARGO
-If you don't have a copy yet just send an e-mail to [getargo@bah.com](mailto:getargo@bah.com) and you'll receive a link to download the file shortly. If you don't see a copy you might want to check your spam/junk folder.
 
 ##Setup
 
