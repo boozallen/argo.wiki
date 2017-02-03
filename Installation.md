@@ -5,12 +5,10 @@ This page walks through how to obtain a copy of Argo and get it setup and config
 * [Get Argo](#get-argo)
 * [Watch How-To Video](#watch-how-to-video)
 * [Setup](#setup)
-   * [Save XLL](#save-xll)
-   * [Open Excel](#open-excel)
+   * [Extract ZIP file](#extract-zip-file)
    * [Open Add-in Manager](#open-add-in-manager)
-   * [Select and Load ArgoXLL](#select-and-load-argoxll)
+   * [Select and Load Argo](#select-and-load-argo)
    * [Successfully Loaded](#successfully-loaded)
-* [Load Developer Tab](#load-developer-tab)
 
 ##Get Argo
 If you don't have a copy yet just send an e-mail to [getargo@bah.com](mailto:getargo@bah.com) and you'll receive a link to download the file shortly. If you don't see a copy you might want to check your spam/junk folder.
@@ -18,7 +16,7 @@ If you don't have a copy yet just send an e-mail to [getargo@bah.com](mailto:get
 ##Setup
 
 ###Extract ZIP file
-After clicking the download link, you will be directed to a download webpage on your web browser and your download will begin automatically. It will download a ZIP file called "Argo-4.zip".  When the ZIP file finishes downloading, navigate its containing folder. Right-click the ZIP file and click "Extract All".
+After clicking the download link, you will be directed to a download webpage on your web browser and your download will begin automatically. It will download a ZIP file called "Argo-4.zip".  When the ZIP file finishes downloading, navigate to the ZIP file, right-click it, and select "Extract All". This will display the prompt shown below:
 
 <div align="center"><img src="https://github.com/boozallen/argo/wiki/images/install/ExtractForm.png"></div>
 
@@ -33,7 +31,7 @@ This will open the Options window. On the left, click on the tab that says "Add-
 
 <div align="center"><img src="https://github.com/boozallen/argo/wiki/images/install/OptionsForm.png"></div>
 
-###Select and load ArgoXll
+###Select and load Argo
 
 <div align="center"><img src="https://github.com/boozallen/argo/wiki/images/install/AddInsForm.png"></div>
 
