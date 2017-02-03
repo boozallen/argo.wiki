@@ -3,7 +3,6 @@ This page walks through how to obtain a copy of Argo and get it setup and config
 
 **Table of Contents**
 * [Get Argo](#get-argo)
-* [Watch How-To Video](#watch-how-to-video)
 * [Setup](#setup)
    * [Extract ZIP file](#extract-zip-file)
    * [Open Add-in Manager](#open-add-in-manager)
@@ -20,15 +19,17 @@ After clicking the download link, you will be directed to a download webpage on 
 
 <div align="center"><img src="https://github.com/boozallen/argo/wiki/images/install/ExtractForm.png"></div>
 
-Choose a directory and extract your files there. Remember this file path for later.
+Choose a directory and extract your files there. Remember this file-path for later.
 
 ###Open Add-In Manager
 Start Excel and open a blank workbook. Open the file menu and click "Options".
-This will open the Options window. On the left, click on the tab that says "Add-ins". Select "Excel Add-ins" from the Manage drop-down box and then click "Go..."
+This will open the Excel Options window. On the left, click on the tab labelled "Add-ins". Select "Excel Add-ins" from the Manage drop-down box and then click "Go..."
 
 <div align="center"><img src="https://github.com/boozallen/argo/wiki/images/install/OptionsForm.png"></div>
 
 ###Select and Load Argo
+
+You have now opened the Add-in manager, shown below.
 
 <div align="center"><img src="https://github.com/boozallen/argo/wiki/images/install/AddInsForm.png"></div>
 
@@ -36,11 +37,11 @@ The Add-ins manager lists the current Excel Add-ins enabled on your computer. If
 
 <div align="center"><img src="https://github.com/boozallen/argo/wiki/images/install/BrowseWindow.png"></div>
 
-The Add-in manager should now display the Argo add-in and it should automatically be checked. Press "OK".
+The Add-in manager should now display the Argo add-in and it should automatically be checked. Click "OK".
 
 <div align="center"><img src="https://github.com/boozallen/argo/wiki/images/install/AddInsForm2.png"></div>
 
 ###Successfully Loaded
-You should see a new "ARGO" ribbon tab at the top indicating that Argo successfully loaded. Loading Argo only needs to be done once, starting Excel in the future should automatically load Argo. If you want to disable Argo, navigate back Add-in manager and uncheck Argo.
+You should see a new "ARGO" ribbon tab at the top indicating that Argo successfully loaded. Loading Argo only needs to be done once. In the future, Argo will automatically be loaded when you start Excel. If you want to disable Argo, navigate back Add-in manager and uncheck Argo.
 
 <div align="center"><img src="https://github.com/boozallen/argo/wiki/images/install/ribbon.png"></div>
