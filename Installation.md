@@ -30,6 +30,8 @@ This will open the Excel Options window. On the left, click on the tab labelled 
 
 ###Select and Load Argo
 
+You have now opened the Add-in manager, shown below.
+
 <div align="center"><img src="https://github.com/boozallen/argo/wiki/images/install/AddInsForm.png"></div>
 
 The Add-ins manager lists the current Excel Add-ins enabled on your computer. If you have a previous version of Argo enabled here, _please uncheck it now!_ Next click "Browse..." and navigate to the Argo-4 folder that you extracted earlier. Select the file "Argo-4.xll" and then click "OK".
