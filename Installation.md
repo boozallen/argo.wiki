@@ -3,7 +3,6 @@ This page walks through how to obtain a copy of Argo and get it setup and config
 
 **Table of Contents**
 * [Get Argo](#get-argo)
-* [Watch How-To Video](#watch-how-to-video)
 * [Setup](#setup)
    * [Extract ZIP file](#extract-zip-file)
    * [Open Add-in Manager](#open-add-in-manager)
@@ -38,7 +37,7 @@ The Add-ins manager lists the current Excel Add-ins enabled on your computer. If
 
 <div align="center"><img src="https://github.com/boozallen/argo/wiki/images/install/BrowseWindow.png"></div>
 
-The Add-in manager should now display the Argo add-in and it should automatically be checked. Press "OK".
+The Add-in manager should now display the Argo add-in and it should automatically be checked. Click "OK".
 
 <div align="center"><img src="https://github.com/boozallen/argo/wiki/images/install/AddInsForm2.png"></div>
 
