@@ -24,7 +24,7 @@ Choose a directory and extract your files there. Remember this file path for lat
 
 ###Open Add-In Manager
 Start Excel and open a blank workbook. Open the file menu and click "Options".
-This will open the Options window. On the left, click on the tab that says "Add-ins". Select "Excel Add-ins" from the Manage drop-down box and then click "Go..."
+This will open the Excel Options window. On the left, click on the tab that says "Add-ins". Select "Excel Add-ins" from the Manage drop-down box and then click "Go..."
 
 <div align="center"><img src="https://github.com/boozallen/argo/wiki/images/install/OptionsForm.png"></div>
 
