@@ -15,7 +15,7 @@ If you don't have a copy yet just send an e-mail to [getargo@bah.com](mailto:get
 
 ##Setup
 
-###Extract ZIP file
+###Extract ZIP File
 After clicking the download link, you will be directed to a download webpage on your web browser and your download will begin automatically. It will download a ZIP file called "Argo-4.zip".  When the ZIP file finishes downloading, navigate to the ZIP file, right-click it, and select "Extract All". This will display the prompt shown below:
 
 <div align="center"><img src="https://github.com/boozallen/argo/wiki/images/install/ExtractForm.png"></div>
@@ -31,7 +31,7 @@ This will open the Options window. On the left, click on the tab that says "Add-
 
 <div align="center"><img src="https://github.com/boozallen/argo/wiki/images/install/OptionsForm.png"></div>
 
-###Select and load Argo
+###Select and Load Argo
 
 <div align="center"><img src="https://github.com/boozallen/argo/wiki/images/install/AddInsForm.png"></div>
 
