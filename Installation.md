@@ -41,7 +41,7 @@ The Add-ins manager lists the current Excel Add-ins enabled on your computer. If
 
 <div align="center"><img src="https://github.com/boozallen/argo/wiki/images/install/BrowseWindow.png"></div>
 
-The Add-in manager should now display the Argo add-in and it should automatically be checked.
+The Add-in manager should now display the Argo add-in and it should automatically be checked. Press "OK".
 
 <div align="center"><img src="https://github.com/boozallen/argo/wiki/images/install/AddInsForm2.png"></div>
 
