@@ -1,5 +1,5 @@
 #Installation
-This page walks through how to obtain a copy of Argo and get it setup and configured.
+This guide explains how to obtain and install Argo on Excel.
 
 **Table of Contents**
 * [Get Argo](#get-argo)
@@ -10,7 +10,7 @@ This page walks through how to obtain a copy of Argo and get it setup and config
    * [Successfully Loaded](#successfully-loaded)
 
 ##Get Argo
-If you don't have a copy yet just send an e-mail to [getargo@bah.com](mailto:getargo@bah.com) and you'll receive a link to download the file shortly. If you don't see a copy you might want to check your spam/junk folder.
+Send an e-mail to [getargo@bah.com](mailto:getargo@bah.com) and you'll receive an automatic response with a link to download Argo. If you don't see an email, please check your spam/junk folder.
 
 ##Setup
 
