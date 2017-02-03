@@ -19,7 +19,7 @@ After clicking the download link, you will be directed to a download webpage on 
 
 <div align="center"><img src="https://github.com/boozallen/argo/wiki/images/install/ExtractForm.png"></div>
 
-Choose a directory and extract your files there. Remember this file path for later.
+Choose a directory and extract your files there. Remember this file-path for later.
 
 ###Open Add-In Manager
 Start Excel and open a blank workbook. Open the file menu and click "Options".
