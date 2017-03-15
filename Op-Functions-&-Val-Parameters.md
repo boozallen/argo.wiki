@@ -1,6 +1,6 @@
 **Table of Contents**
-* [Op Functions](#Op-Functions)
-* [Val Parameters](#Val-Parameters)
+* [Op Functions](#op-functions)
+* [Val Parameters](#val-parameters)
 
 # Op Functions
 
