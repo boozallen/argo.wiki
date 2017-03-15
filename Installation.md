@@ -1,4 +1,4 @@
-#Installation
+# Installation
 This guide explains how to obtain and install Argo on Excel.
 
 **Table of Contents**
