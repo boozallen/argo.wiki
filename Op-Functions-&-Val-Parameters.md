@@ -1,3 +1,7 @@
+**Table of Contents**
+* [Op Functions](#Op-Functions)
+* [Val Parameters](#Val-Parameters)
+
 # Op Functions
 
 These functions are designed to retrieve raw data or statistics from cells that have Argo distributions or results defined in them.
