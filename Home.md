@@ -5,8 +5,9 @@ Argo leverages Excel's calculation dependency chain to create dynamic simulation
 
 ### System Requirements
 
-* Operating System: Windows 7,8,10
-* Excel 2010, 2013, 2016 (32-bit)
+* Operating System: Windows XP or newer 
+* [.NET Framework 4](https://www.microsoft.com/en-us/download/details.aspx?id=17851) (this is most likely already installed as a part of Windows)
+* Excel 2007-2016 32/64-bit
 
 # Resources
 
