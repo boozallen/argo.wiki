@@ -2,6 +2,7 @@
 An uncertain element in your model may take on a range of possible values: some more likely, some less likely.  To define uncertain variables in Argo, choose a probability distribution function from the wide selection of Argo distribution functions.  Although cells in the spreadsheet containing distribution functions display a single number, the cell represents a sample of possible values that the simulation will produce.  The available distributions in Argo can take on many shapes to represent the real-world system being modeled.
 
 **Table of Contents**
+
 * [Distribution Functions](#distribution-functions)
   * [Defining a Distribution](#defining-a-distribution)
   * [Distribution Val Functions](#distribution-val-functions)
