@@ -77,34 +77,34 @@ Example:  `=rtaBeta(2,5,0,1,valLikelihood(.75))`
 
 This function defines the lower truncation threshold for a distribution. In other words, a distribution will not simulate a value below the set lower bound. The lower bound can be any value in a distribution's domain (accepted values). For instance, the log-normal distribution accepts values greater than or equal to 0, thus including any value less than 0 for valLowerBound for the log-normal distribution will give the #VALUE! Error.
 
-Example:  `=rtaNormal(0,1,valLowerBound(-2))
-      =rtaNormal(0,1,valLowerBound(-2),valUpperBound(2))`
+Example: `=rtaNormal(0,1,valLowerBound(-2))`
+Example2: `=rtaNormal(0,1,valLowerBound(-2),valUpperBound(2))`
 
 **valNAME**
 
 This function names a distribution or result so that it can more easily be organized and found within the control panel. Any combination of words, spaces, numbers, or symbols can be used to create the name. All you need to do is type =valNAME(“ Blank “). Don’t forget the quotation marks!
 
-Example:  `=rtaLognormal(10,1,valName(“Risk1”))
-      =rtaResult(SUM(A1:A5),valName(“Total Cost”))`
+Example: `=rtaLognormal(10,1,valName(“Risk1”))`
+Example2: `=rtaResult(SUM(A1:A5),valName(“Total Cost”))`
 
 **valPOINTESTIMATE**
 
 This function specifies what value is shown within excel. Because distributions are built of a large sample of data and change dynamically in Argo, it is very difficult to keep a neat and uniform worksheet in the model. Point estimate solves this problem by placing a single value to represent the cell value at all times. The below example will show 0.7 in the cell instead of showing a trial from the simulation.
 
-Example:  `=rtaExponential(0.7,valPointEstimate(0.7))`
+Example: `=rtaExponential(0.7,valPointEstimate(0.7))`
 
 **valSHIFT**
 
 This function defines a shift parameter that can shift all of the distribution samples. This allows you to maintain the same distribution while shifting output to the appropriate one for the respective model.  The example below will have a distribution with a mean of 100.
 
-Example:  `=rtaNormal(0,1,valShift(100))`
+Example: `=rtaNormal(0,1,valShift(100))`
 
 **valUPPERBOUND**
 
 This function defines the upper truncation threshold for a distribution. In other words, a distribution will not simulate a value above the set upper bound. The upper bound can be any value and can be applied in a number of facets including cost and sale price forecasting.
 
-Example:  `=rtaNormal(0,1,valUpperBound(2))
-      =rtaNormal(0,1,valLowerBound(-2),valUpperBound(2))`
+Example: `=rtaNormal(0,1,valUpperBound(2))`
+Example2: `=rtaNormal(0,1,valLowerBound(-2),valUpperBound(2))`
 
 ## Distribution Return Values
 Similar to the **valPOINTESTIMATE** function, you can have each distribution in the workbook to display a point estimate at all times.  The default setting will display a random trial each time the worksheet is recalculated.  
