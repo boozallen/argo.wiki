@@ -36,7 +36,7 @@ These functions are designed to retrieve raw data or statistics from cells that 
 ##  opExpValMargin(Distribution):
  Returns ExpGainRatio – ExpLoss Ratio. Distribution is an Argo probability Distribution or Result.
 ##  opFrequency(Distribution):
- Returns how often samples of the probability distribution occur within a range of values. Distribution is an Argo probability Distribution or Result. Bin is an array of, or reference to, intervals to group the probability distribution’s samples.
+ Returns how often samples of the probability distribution occur within a range of values. Distribution is an Argo probability Distribution or Result. Bin is an array of, or reference to, intervals to group the probability distribution's samples.
 ##  opKurt(Distribution):
  Returns the kurtosis of the probability distribution samples. Distribution is an Argo probability Distribution or Result.
 ##  opMax(Distribution):
@@ -52,7 +52,7 @@ These functions are designed to retrieve raw data or statistics from cells that 
 ##  opPercentInterval(Distribution, Lower, Upper):
  Returns the percentage of the distribution that falls in the provided range (Lower <= x <= Upper). Distribution is an Argo probability Distribution or Result. Lower is the lower value of the range. Upper is the upper value of the range.
 ##  opPercentRank(Distribution, X):
- Returns the rank of a value in a probability distribution’s samples as a percentage of the samples. Distribution is an Argo probability Distribution or Result. X is the value in question.
+ Returns the rank of a value in a probability distribution's samples as a percentage of the samples. Distribution is an Argo probability Distribution or Result. X is the value in question.
 ##  opRange(Distribution):
  Returns the range of the probability distribution samples. Distribution is an Argo probability Distribution or Result.
 ##  opSemiDev(Distribution, Target, Downside[OPTIONAL]):
@@ -111,16 +111,16 @@ These functions are designed to retrieve raw data or statistics from cells that 
 Val parameters are optional parameters used in a Argo distribution formula. To use a val parameter, add it as a parameter in your formula (i.e. `rtaNormal(0,1,valName("My Distribution"),valShift(1))`). Note you can use more than one val parameter.
 
 ##  ValCorrMatApply(MatrixDefinition, Position):
- An optional parameter that includes this distribution in a defined rAnk correlation matrix. MatrixDefinition is a cell containing a RtaCorrMatDefine formula. Position is this distribution’s index in the rAnk correlation matrix.
+ An optional parameter that includes this distribution in a defined rAnk correlation matrix. MatrixDefinition is a cell containing a RtaCorrMatDefine formula. Position is this distribution's index in the rAnk correlation matrix.
 ##  ValLikelihood(Likelihood):
- An optional parameter that specifies the uncertain input’s likelihood of occurrence. Likelihood is the likelihood that the uncertain input will occur (between 0.0 And 1.0).
+ An optional parameter that specifies the uncertain input's likelihood of occurrence. Likelihood is the likelihood that the uncertain input will occur (between 0.0 And 1.0).
 ##  ValLowerBound(Lowerbound):
- An optional parameter that specifies the uncertain input’s lowerbound. Lowerbound is the real number lowerbound of the uncertain input. 
+ An optional parameter that specifies the uncertain input's lowerbound. Lowerbound is the real number lowerbound of the uncertain input. 
 ##  ValName(Name):
- An optional parameter that specifies the uncertain input’s name. Name is the name of the uncertain input.
+ An optional parameter that specifies the uncertain input's name. Name is the name of the uncertain input.
 ##  ValPointEstimate(PointEstimate):
  An optional parameter that forces the RTA function to return a single value to the worksheet instead of a rAndom draw. PointEstimate is the real number value to be returned by the function to the worksheet.
 ##  ValShift(Shift):
- An optional parameter that shifts the uncertain input’s location along the unit axis. Shift is the real number value to shift the location of the uncertain input.
+ An optional parameter that shifts the uncertain input's location along the unit axis. Shift is the real number value to shift the location of the uncertain input.
 ##  ValUpperBound(Upperbound):
- An optional parameter that specifies the uncertain input’s upperbound. Upperbound is the real number upperbound of the uncertain input.
+ An optional parameter that specifies the uncertain input's upperbound. Upperbound is the real number upperbound of the uncertain input.
