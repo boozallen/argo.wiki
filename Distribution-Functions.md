@@ -79,7 +79,7 @@ This function defines the lower truncation threshold for a distribution. In othe
 
 Example: `=rtaNormal(0,1,valLowerBound(-2))`
 
-Example2: `=rtaNormal(0,1,valLowerBound(-2),valUpperBound(2))`
+Example: `=rtaNormal(0,1,valLowerBound(-2),valUpperBound(2))`
 
 **valNAME**
 
@@ -87,7 +87,7 @@ This function names a distribution or result so that it can more easily be organ
 
 Example: `=rtaLognormal(10,1,valName(“Risk1”))`
 
-Example2: `=rtaResult(SUM(A1:A5),valName(“Total Cost”))`
+Example: `=rtaResult(SUM(A1:A5),valName(“Total Cost”))`
 
 **valPOINTESTIMATE**
 
@@ -107,7 +107,7 @@ This function defines the upper truncation threshold for a distribution. In othe
 
 Example: `=rtaNormal(0,1,valUpperBound(2))`
 
-Example2: `=rtaNormal(0,1,valLowerBound(-2),valUpperBound(2))`
+Example: `=rtaNormal(0,1,valLowerBound(-2),valUpperBound(2))`
 
 ## Distribution Return Values
 Similar to the **valPOINTESTIMATE** function, you can have each distribution in the workbook to display a point estimate at all times.  The default setting will display a random trial each time the worksheet is recalculated.  
