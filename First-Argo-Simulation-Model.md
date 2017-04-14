@@ -10,6 +10,7 @@ The monthly operating cost for this business includes:
 * Variable Costs (e.g. Gasoline, Cost of Units Sold)
 
 **Table of Contents**
+
 * [Introduction](#introduction)
 * [Identifying Uncertainty Associated with Model Inputs](#identifying-uncertainty-associated-with-model-inputs)
 * [Building a Simple Model](#building-a-simple-model)
