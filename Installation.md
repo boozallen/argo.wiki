@@ -18,7 +18,7 @@ Send an e-mail to [getargo@bah.com](mailto:getargo@bah.com) and you'll receive a
 ### Extract ZIP File
 After clicking the download link, you will be directed to a download webpage on your web browser and your download will begin automatically. It will download a ZIP file called "Argo-4.1.zip".  When the ZIP file finishes downloading, navigate to the ZIP file, right-click it, and select "Extract All". This will display the prompt shown below:
 
-<div align="center"><img src="https://github.com/boozallen/argo/wiki/images/install/ExtractForm.png"></div>
+<div align="center">[[images/install/ExtractForm.png]]</div>
 
 Choose a directory and extract your files there. Remember this file-path for later.
 
@@ -26,23 +26,23 @@ Choose a directory and extract your files there. Remember this file-path for lat
 Start Excel and open a blank workbook. Open the file menu and click "Options".
 This will open the Excel Options window. On the left, click on the tab labelled "Add-ins". Select "Excel Add-ins" from the Manage drop-down box and then click "Go..."
 
-<div align="center"><img src="https://github.com/boozallen/argo/wiki/images/install/OptionsForm.png"></div>
+<div align="center">[[images/install/OptionsForm.png]]</div>
 
 ### Select and Load Argo
 
 You have now opened the Add-in manager, shown below.
 
-<div align="center"><img src="https://github.com/boozallen/argo/wiki/images/install/AddInsForm.png"></div>
+<div align="center">[[images/install/AddInsForm.png]]</div>
 
 The Add-in manager lists the current Excel Add-ins enabled on your computer. If you have a previous version of Argo enabled here, _please uncheck it now!_ Next click "Browse..." and navigate to the Argo-4.1 folder that you extracted earlier. Select the file "Argo-4.1.xll" and then click "OK".
 
-<div align="center"><img src="https://github.com/boozallen/argo/wiki/images/install/BrowseWindow.png"></div>
+<div align="center">[[images/install/BrowseWindow.png]]</div>
 
 The Add-in manager should now display the Argo add-in and it should automatically be checked. Click "OK".
 
-<div align="center"><img src="https://github.com/boozallen/argo/wiki/images/install/AddInsForm2.png"></div>
+<div align="center">[[images/install/AddInsForm2.png]]</div>
 
 ### Successfully Loaded
 You should see a new "ARGO" ribbon tab at the top indicating that Argo successfully loaded. Loading Argo only needs to be done once. In the future, Argo will automatically load when you start Excel. If you want to disable Argo, navigate back to the Add-in manager and uncheck Argo.
 
-<div align="center"><img src="https://github.com/boozallen/argo/wiki/images/install/ribbon.png"></div>
+<div align="center">[[images/install/ribbon.png]]</div>
