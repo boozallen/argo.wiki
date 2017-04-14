@@ -78,6 +78,7 @@ Example:  `=rtaBeta(2,5,0,1,valLikelihood(.75))`
 This function defines the lower truncation threshold for a distribution. In other words, a distribution will not simulate a value below the set lower bound. The lower bound can be any value in a distribution's domain (accepted values). For instance, the log-normal distribution accepts values greater than or equal to 0, thus including any value less than 0 for valLowerBound for the log-normal distribution will give the #VALUE! Error.
 
 Example: `=rtaNormal(0,1,valLowerBound(-2))`
+
 Example2: `=rtaNormal(0,1,valLowerBound(-2),valUpperBound(2))`
 
 **valNAME**
@@ -85,6 +86,7 @@ Example2: `=rtaNormal(0,1,valLowerBound(-2),valUpperBound(2))`
 This function names a distribution or result so that it can more easily be organized and found within the control panel. Any combination of words, spaces, numbers, or symbols can be used to create the name. All you need to do is type =valNAME(“ Blank “). Don’t forget the quotation marks!
 
 Example: `=rtaLognormal(10,1,valName(“Risk1”))`
+
 Example2: `=rtaResult(SUM(A1:A5),valName(“Total Cost”))`
 
 **valPOINTESTIMATE**
@@ -104,6 +106,7 @@ Example: `=rtaNormal(0,1,valShift(100))`
 This function defines the upper truncation threshold for a distribution. In other words, a distribution will not simulate a value above the set upper bound. The upper bound can be any value and can be applied in a number of facets including cost and sale price forecasting.
 
 Example: `=rtaNormal(0,1,valUpperBound(2))`
+
 Example2: `=rtaNormal(0,1,valLowerBound(-2),valUpperBound(2))`
 
 ## Distribution Return Values
