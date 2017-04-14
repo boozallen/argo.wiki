@@ -2,6 +2,7 @@
 This guide explains how to obtain and install Argo on Excel.
 
 **Table of Contents**
+
 * [Get Argo](#get-argo)
 * [Setup](#setup)
    * [Extract ZIP file](#extract-zip-file)
