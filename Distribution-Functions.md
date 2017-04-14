@@ -25,7 +25,6 @@ An uncertain element in your model may take on a range of possible values: some 
   * [Discrete Distribution Types](#discrete-distribution-types)
     * [RtaBernoulli](#rtabernoulli)
     * [RtaBinomial](#rtabinomial)
-    * [RtaCategorical](#rtacategorical)
     * [RtaGeometric](#rtageometric)
     * [RtaHypergeometric](#rtahypergeometric)
     * [RtaNegBinomial](#rtanegbinomial)
@@ -276,14 +275,6 @@ Parameters:
 * _Probability_ is the likelihood (between 0 and 1) that any given trial succeeds
 
 <div align="center">[[images/distributions/rtaBinomial.png]]</div>
-
-### rtaCategorical
-This function defines a _categorical distribution_ in the selected cell.  The categorical distribution is a customized discrete probability distribution.  The user specifies some number of possible outcome values, and assigns to each value a weight that determines its relative probability of occurring.
-
-Parameters:
-_Value – Weight Pairs_ is a bracketed list (“array”) of the outcomes and their weights, in the form {value, weight, value, weight…}.  Alternatively, _Value – Weight Pairs_ may reference a table.  Since the weights represent relative probabilities, they need not sum to 1.
-
-<div align="center">[[images/distributions/rtaCategorical.png]]</div>
 
 ### rtaGeometric
 This function defines a _geometric distribution_ in the selected cell.  The geometric distribution is a discrete probability distribution concerned with the number of failed trials that precede a successful one.  If each trial is independent with the same probability of success, and trials continue until one succeeds, then the geometric distribution predicts how many failures come first.
