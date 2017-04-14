@@ -8,7 +8,7 @@
 These functions are designed to retrieve raw data or statistics from cells that have Argo distributions or results defined in them.
 
 ##  op(Distribution):
- Returns the probability distribution samples as an array. Distribution is an Argo probability distribution or Results. Deprecated – use OpData instead.
+ Returns the probability distribution samples as an array. Distribution is an Argo probability distribution or Results. Deprecated - use OpData instead.
 ##  opAveDev(Distribution):
  Returns the average of the absolute deviations of the probability distribution samples from their average. Distribution is an Argo probability Distribution or Result
 ##  opAverage(Distribution):
@@ -26,15 +26,15 @@ These functions are designed to retrieve raw data or statistics from cells that 
 ##  opData(Distribution, Orientation[OPTIONAL]):
  Returns the probability distribution samples as an array. Distribution is an Argo probability Distribution or Result. Orientation determines the orientation of the return array; True Returns column array, False Returns row array. True if omitted
 ##  opExpGain(Distribution):
- Returns the average of all values greater than 0 then multiplies the product by 1 – (percentage from 0) among all data. Distribution is an Argo probability Distribution or Result.
+ Returns the average of all values greater than 0 then multiplies the product by 1 - (percentage from 0) among all data. Distribution is an Argo probability Distribution or Result.
 ##  opExpGainRatio(Distribution):
  Returns the semi variance of the probability distribution samples. Distribution is an Argo probability Distribution or Result.
 ##  opExpLoss(Distribution):
- Returns the average of all values less than 0 then multiplies the product by 1 – (percentage from 0) among all data. Distribution is an Argo probability Distribution or Result.
+ Returns the average of all values less than 0 then multiplies the product by 1 - (percentage from 0) among all data. Distribution is an Argo probability Distribution or Result.
 ##  opExpLossRation(Distribution):
  Returns the expected loss ratio for a specified indefinite function. Distribution is an Argo probability Distribution or Result.
 ##  opExpValMargin(Distribution):
- Returns ExpGainRatio – ExpLoss Ratio. Distribution is an Argo probability Distribution or Result.
+ Returns ExpGainRatio - ExpLoss Ratio. Distribution is an Argo probability Distribution or Result.
 ##  opFrequency(Distribution):
  Returns how often samples of the probability distribution occur within a range of values. Distribution is an Argo probability Distribution or Result. Bin is an array of, or reference to, intervals to group the probability distribution's samples.
 ##  opKurt(Distribution):
