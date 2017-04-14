@@ -262,7 +262,7 @@ All probability distributions can be classified as discrete probability distribu
 This section focuses on discrete probability distributions.  A discrete probability distribution represents a countable number of values.
 
 ### rtaBernoulli
-This function defines a _Bernoulli distributio_n in the selected cell. The Bernoulli distribution (sometimes called the “Yes-No” distribution) is a discrete, all-or-nothing probability distribution. With probability Probability, it takes on a value, _Impact_. With probability 1 – _Probability_, it takes on the value 0.
+This function defines a _Bernoulli distributio_n in the selected cell. The Bernoulli distribution (sometimes called the “Yes-No” distribution) is a discrete, all-or-nothing probability distribution. With probability Probability, it takes on a value, _Impact_. With probability 1 - _Probability_, it takes on the value 0.
 
 Parameters:
 * _Impact_ is numeric value of the impact of the Bernoulli distribution
