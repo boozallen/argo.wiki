@@ -4,4 +4,4 @@
 - [[Installation Guide|Installation]]
 - [[First Simulation Model|First-Argo-Simulation-Model]]
 - [[Argo Probability Distributions|Distribution-Functions]]
-- [[Op Functions & Val Parameters|Op-Functions-&-Val-Parameters]]
+- [[Op Functions & Val Parameters|Op-Functions-Val-Parameters]]
