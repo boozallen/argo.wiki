@@ -1,5 +1,5 @@
 # Getting Started: First Argo Simulation Model
-This basic example will help us cover the step-by-step process of creating a simple cost and profit model utilizing Argo’s interface and compare it with a very simplistic model that does not use simulation. We will also discuss how to interpret results of the Argo model and perform risk assessment.  The model is explained in-depth throughout this page, but you can follow along yourself using the basic simulation example model provided in [Basic Simulation Model - Business Operating Cost Model](examples/Basic%20Simulation%20Example%20-%20Business%20Operating%20Cost%20Model.xlsx). 
+This basic example will help us cover the step-by-step process of creating a simple cost and profit model utilizing Argo's interface and compare it with a very simplistic model that does not use simulation. We will also discuss how to interpret results of the Argo model and perform risk assessment.  The model is explained in-depth throughout this page, but you can follow along yourself using the basic simulation example model provided in [Basic Simulation Model - Business Operating Cost Model](examples/Basic%20Simulation%20Example%20-%20Business%20Operating%20Cost%20Model.xlsx). 
 
 <div align="center">[[images/simplemodel/foodtruck.jpg]]</div>
 
@@ -29,7 +29,7 @@ The monthly operating cost for this business includes:
 The user-friendly Argo interface makes building a new simulation model very straightforward. You start by identifying all the variables necessary to calculate the final results. From these, you identify which variables are uncertain, and use the appropriate distribution function to calculate their uncertainty. Your final results will reflect these distributions and will allow you to use Argo to perform analysis.
 
 Every model that involves risk assessment contains two types of variables: pre-determined variables and uncertain variables:
-* **Pre-determined variables** refer to fixed values or functions of fixed values.  Monthly car payments, employee’s yearly salary (the sum of 12 monthly salaries), or a factory rent payment are examples of pre-determined variables.
+* **Pre-determined variables** refer to fixed values or functions of fixed values.  Monthly car payments, employee's yearly salary (the sum of 12 monthly salaries), or a factory rent payment are examples of pre-determined variables.
 * **Uncertain variables** are those variables that vary depending on internal or external factors. For instance, the price of gas on a given day, lending rates or quantity of a good demanded are all uncertain variables. Uncertain variables either takes on values according to well-known probability distributions or are functions of probability distributions and pre-determined variables. For instance, the price of gasoline could be modeled using a Triangular distribution with parameters of minimum price, most likely price and maximum price. Other uncertain variables are outputs of combinations of several distributions and/or pre-determined variables. For example, monthly cost of gasoline determined by the price of gasoline (modeled via a Triangular distribution) multiplied by a pre-determined number of gallons purchased.
 
 ## Identifying Uncertainty Associated with Model Inputs
@@ -67,7 +67,7 @@ To create a dynamic and more accurate model, we will use Argo to simulate our un
 
 As mentioned in section [Identifying Uncertainty Associated with Model Inputs](#identifying-uncertainty-associated-with-model-inputs) we will use triangular distribution to model all of our uncertain input variables. Triangular distribution is determined by three parameters: lower bound, mode, and upper bound. Note that distribution type and parameters for each of the uncertain variables are contained in the table to the right of the main input table.
 
-Now, we will create a **triangular distribution** to determine gasoline cost. First, select cell D13 (the cell where distribution will be assigned). Then go to the Argo tab in the Excel ribbon and select **Distribution → Continuous → Triangular** as shown below.
+Now, we will create a **triangular distribution** to determine gasoline cost. First, select cell D13 (the cell where distribution will be assigned). Then go to the Argo tab in the Excel ribbon and select **Distribution ? Continuous ? Triangular** as shown below.
 
 <div align="center">[[images/simplemodel/selectTriangularDist.png]]</div>
 
@@ -81,7 +81,7 @@ We have now defined all of the **uncertain variables** in our model in terms of 
 <div align="center">[[images/simplemodel/enterGrossProfitFormula.png]]</div>
 
 ### Defining Uncertain Results
-We've defined all uncertain variables that are described by probability distributions as described above, but the quantity we are really interested in is Gross Profit. Gross Profit is defined as Revenue minus Total Costs, so that formula in cell `D25` is `= D23-D18`. To perform risk analysis on Gross Profit, we need to add its formula into the simulation, so that we keep track of how Gross Profit changes as all the distributions it depends on vary. We achieve this by designating cell `D25` as a **Result** via Argo functions. To do so we select cell `D25`. Then, under the Argo tab in the Excel ribbon we select **Result** → **Add Result** as shown below.
+We've defined all uncertain variables that are described by probability distributions as described above, but the quantity we are really interested in is Gross Profit. Gross Profit is defined as Revenue minus Total Costs, so that formula in cell `D25` is `= D23-D18`. To perform risk analysis on Gross Profit, we need to add its formula into the simulation, so that we keep track of how Gross Profit changes as all the distributions it depends on vary. We achieve this by designating cell `D25` as a **Result** via Argo functions. To do so we select cell `D25`. Then, under the Argo tab in the Excel ribbon we select **Result** ? **Add Result** as shown below.
 
 <div align="center">[[images/simplemodel/addResultD25.png]]</div>
 
@@ -102,12 +102,12 @@ When the simulation is finished, the model will reflect updated values.
 ## Model Analysis
 Now that we have created simulation of our model, we can perform statistical analysis. We do so by analyzing statistical parameters that Argo produced during the simulation. We discuss three ways of performing analysis in this section:
 
-* Argo’s [OP functions](#op-functions) which allow manual access to data produced by Argo and its statistical parameters via Excel formulas.
-* Argo’s [Analysis Wizard](#analysis-wizard) feature which provides a visual and quantitative representation of the data produced by Argo in an interactive review window.
-* Argo’s [Embedded Charts](#embedded-charts) feature which allows Excel charts to be embedded directly into worksheets.
+* Argo's [OP functions](#op-functions) which allow manual access to data produced by Argo and its statistical parameters via Excel formulas.
+* Argo's [Analysis Wizard](#analysis-wizard) feature which provides a visual and quantitative representation of the data produced by Argo in an interactive review window.
+* Argo's [Embedded Charts](#embedded-charts) feature which allows Excel charts to be embedded directly into worksheets.
 
 ### OP Functions
-As we mentioned in [Model Analysis](#model-analysis), Argo’s OP functions allow the user to access the data produced by Argo during the simulation and its statistical parameters. The most basic function, Op, pulls the values from a simulation. Using the format `=Op()`, you can access as many values as you have simulated. We call each sampling of a distribution a trial. In our simulation we have produced 1000 trials for each distribution and thus for each result as well. Note that 1000 trials per simulation is the default value. It can be changed by going to **Argo → Options → Simulation Preferences**.
+As we mentioned in [Model Analysis](#model-analysis), Argo's OP functions allow the user to access the data produced by Argo during the simulation and its statistical parameters. The most basic function, Op, pulls the values from a simulation. Using the format `=Op()`, you can access as many values as you have simulated. We call each sampling of a distribution a trial. In our simulation we have produced 1000 trials for each distribution and thus for each result as well. Note that 1000 trials per simulation is the default value. It can be changed by going to **Argo ? Options ? Simulation Preferences**.
 
 To access some values that were produced by _Gross Profit_ in Cell `D25`, we will select some cells (10 in this example) and type in `=Op(D25)`. Because we are looking at an array, rather than just pressing enter, we will press **Ctrl-Shift-Enter**, and voila:
 
@@ -144,7 +144,7 @@ The side panel contains three tabs with detailed options:
 * **Options** - the third tab provides access to options for customizing the plots
 
 ### Sensitivity
-The Sensitivity Analysis allows us to view the factors influencing our selected variable. To look at the sensitivity of the Gross Profit, `D25`, relative to the uncertain inputs, select **Sensitivity → Correlation** from the Argo ribbon. Select the Results checkbox and then click on the Analysis Wizard button at the bottom right to generate the sensitivity graph. There are a few options that can be set including the method (Pearson, Spearman), sort order, and graph display options.
+The Sensitivity Analysis allows us to view the factors influencing our selected variable. To look at the sensitivity of the Gross Profit, `D25`, relative to the uncertain inputs, select **Sensitivity ? Correlation** from the Argo ribbon. Select the Results checkbox and then click on the Analysis Wizard button at the bottom right to generate the sensitivity graph. There are a few options that can be set including the method (Pearson, Spearman), sort order, and graph display options.
  
 <div align="center">[[images/simplemodel/sensitivityAnalysisD25.png]]</div>
 
@@ -155,7 +155,7 @@ Another analysis option available in Argo is Embed Charts functionality. This op
 
 <div align="center">[[images/simplemodel/embedChartsButton.png]]</div>
 
-**Embed Charts → Results** brings up the following dialog box which allows user to select options they'd like displayed (Frequency, CDF, RCDF and/or a combination chart).  Select all four of the Single chart options and the Multiple chart option and then click the Analysis Wizard button in the bottom-right. Two new worksheets should be added to the workbook. 
+**Embed Charts ? Results** brings up the following dialog box which allows user to select options they'd like displayed (Frequency, CDF, RCDF and/or a combination chart).  Select all four of the Single chart options and the Multiple chart option and then click the Analysis Wizard button in the bottom-right. Two new worksheets should be added to the workbook. 
 
 <div align="center">[[images/simplemodel/embedChartsSelectItems.png]]</div>
 
