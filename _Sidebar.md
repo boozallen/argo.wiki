@@ -1,6 +1,6 @@
 <div align="center"><a href=".">[[images/logos/ARGO_Official Template_06_Vertical_OneLine_Gray.png]]</a></div>
 
-<div>Wiki Contents</div>
+<div>Wiki Contents:</div>
 
 - [[Home]]
 - [[Installation Guide|Installation]]
