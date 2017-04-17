@@ -36,21 +36,21 @@ You can define an Argo distribution in several ways.  First, you can type the fu
 
 * Entering distributions directly into cells
   1. With the Argo add-in installed, select a cell in the workbook.
-  1. Enter `=rta` into the cell to bring up Excel’s IntelliSense list, which will contain the complete library of Argo distributions and results
+  1. Enter `=rta` into the cell to bring up Excel's IntelliSense list, which will contain the complete library of Argo distributions and results
   1. Select the appropriate distribution from the list
   1. Enter appropriate parameters for the distribution
   1. Press **Enter** to assign the distribution
 
 * Entering distributions into cells using the Excel Function Wizard
-  1. On Excel’s ribbon, select the **Formulas** tab and the **Insert Function** button (on the far left)
+  1. On Excel's ribbon, select the **Formulas** tab and the **Insert Function** button (on the far left)
   1. On the **select a category** dropdown menu, select **RTA Discrete Distributions** or **RTA Continuous Distributions**
   1. Select the desired distribution and enter the appropriate distribution parameters
   1. Select **OK** to assign the distribution
 
 * Entering distributions into cells using the Argo tab
   1. On the Argo tab, click **Distribution** and select the desired distribution
-  1. Enter the appropriate distribution parameters into Excel’s Function Wizard
-  1. Select **OK** on Excel’s function wizard to assign the distribution
+  1. Enter the appropriate distribution parameters into Excel's Function Wizard
+  1. Select **OK** on Excel's function wizard to assign the distribution
 
 Please, note that every distribution has to be defined in its own cell, so that a <u>cell containing a distribution should not contain anything else in it</u>. For instance, in the figure below we have cell `D2` defined as `rtaNormal(0,1)` and cell `E2` defined as `rtaUniform(0,5)`.
 
@@ -77,34 +77,37 @@ Example:  `=rtaBeta(2,5,0,1,valLikelihood(.75))`
 
 This function defines the lower truncation threshold for a distribution. In other words, a distribution will not simulate a value below the set lower bound. The lower bound can be any value in a distribution's domain (accepted values). For instance, the log-normal distribution accepts values greater than or equal to 0, thus including any value less than 0 for valLowerBound for the log-normal distribution will give the #VALUE! Error.
 
-Example:  `=rtaNormal(0,1,valLowerBound(-2))
-      =rtaNormal(0,1,valLowerBound(-2),valUpperBound(2))`
+Example: `=rtaNormal(0,1,valLowerBound(-2))`
+
+Example: `=rtaNormal(0,1,valLowerBound(-2),valUpperBound(2))`
 
 **valNAME**
 
-This function names a distribution or result so that it can more easily be organized and found within the control panel. Any combination of words, spaces, numbers, or symbols can be used to create the name. All you need to do is type =valNAME(“ Blank “). Don’t forget the quotation marks!
+This function names a distribution or result so that it can more easily be organized and found within the control panel. Any combination of words, spaces, numbers, or symbols can be used to create the name. All you need to do is type =valNAME(“ Blank “). Don't forget the quotation marks!
 
-Example:  `=rtaLognormal(10,1,valName(“Risk1”))
-      =rtaResult(SUM(A1:A5),valName(“Total Cost”))`
+Example: `=rtaLognormal(10,1,valName(“Risk1”))`
+
+Example: `=rtaResult(SUM(A1:A5),valName(“Total Cost”))`
 
 **valPOINTESTIMATE**
 
 This function specifies what value is shown within excel. Because distributions are built of a large sample of data and change dynamically in Argo, it is very difficult to keep a neat and uniform worksheet in the model. Point estimate solves this problem by placing a single value to represent the cell value at all times. The below example will show 0.7 in the cell instead of showing a trial from the simulation.
 
-Example:  `=rtaExponential(0.7,valPointEstimate(0.7))`
+Example: `=rtaExponential(0.7,valPointEstimate(0.7))`
 
 **valSHIFT**
 
 This function defines a shift parameter that can shift all of the distribution samples. This allows you to maintain the same distribution while shifting output to the appropriate one for the respective model.  The example below will have a distribution with a mean of 100.
 
-Example:  `=rtaNormal(0,1,valShift(100))`
+Example: `=rtaNormal(0,1,valShift(100))`
 
 **valUPPERBOUND**
 
 This function defines the upper truncation threshold for a distribution. In other words, a distribution will not simulate a value above the set upper bound. The upper bound can be any value and can be applied in a number of facets including cost and sale price forecasting.
 
-Example:  `=rtaNormal(0,1,valUpperBound(2))
-      =rtaNormal(0,1,valLowerBound(-2),valUpperBound(2))`
+Example: `=rtaNormal(0,1,valUpperBound(2))`
+
+Example: `=rtaNormal(0,1,valLowerBound(-2),valUpperBound(2))`
 
 ## Distribution Return Values
 Similar to the **valPOINTESTIMATE** function, you can have each distribution in the workbook to display a point estimate at all times.  The default setting will display a random trial each time the worksheet is recalculated.  
@@ -125,7 +128,7 @@ All probability distributions can be classified as discrete probability distribu
 This section focuses on continuous probability distributions.  A continuous probability distribution can take on any value in a specified range.
 
 ### rtaBeta
-This function defines a _beta distribution_ in the selected cell. The beta distribution is a family of continuous probability distributions defined on the interval _(Min, Max)_.  Two positive parameters, _Alpha and Beta_, determine a beta distribution’s shape. The beta distribution is often used to describe the distribution of an unknown probability parameter. For example, a beta distribution may be used to guess at the probability of success that is an input for a binomial distribution or Bernoulli distribution.
+This function defines a _beta distribution_ in the selected cell. The beta distribution is a family of continuous probability distributions defined on the interval _(Min, Max)_.  Two positive parameters, _Alpha and Beta_, determine a beta distribution's shape. The beta distribution is often used to describe the distribution of an unknown probability parameter. For example, a beta distribution may be used to guess at the probability of success that is an input for a binomial distribution or Bernoulli distribution.
 
 Parameters:
 * _Alpha_ is one of the shape parameters. When _Alpha > Beta_, the distribution is left-skewed.
@@ -156,7 +159,7 @@ Parameters:
 <div align="center">[[images/distributions/rtaExponential.png]]</div>
 
 ### rtaGamma
-This function defines a _gamma distribution_ in the selected cell.  The gamma distribution is a continuous probability distribution with a strict lower bound, typically at 0.  Its applications include modeling wait times.  It is defined in terms of the gamma function with a _Shape_ parameter _k_ and a _Scale_ parameter _θ_:
+This function defines a _gamma distribution_ in the selected cell.  The gamma distribution is a continuous probability distribution with a strict lower bound, typically at 0.  Its applications include modeling wait times.  It is defined in terms of the gamma function with a _Shape_ parameter _k_ and a _Scale_ parameter _?_:
 
 <div align="center">[[images/distributions/EQgamma.png]]</div>
 
@@ -194,7 +197,7 @@ Parameters:
 <div align="center">[[images/distributions/rtaNormal.png]]</div>
 
 ### rtaPareto
-This function defines a _Pareto distribution_ in the selected cell.  The Pareto distribution is a continuous probability distribution with a strict lower limit. It is sometimes used to model the distribution of incomes and other financial factors. The Pareto distribution is defined with a scale or _Scale_ parameter xm and a _Shape_ parameter _α_ as follows
+This function defines a _Pareto distribution_ in the selected cell.  The Pareto distribution is a continuous probability distribution with a strict lower limit. It is sometimes used to model the distribution of incomes and other financial factors. The Pareto distribution is defined with a scale or _Scale_ parameter xm and a _Shape_ parameter _a_ as follows
 
 <div align="center">[[images/distributions/EQpareto.png]]</div>
 
@@ -205,10 +208,10 @@ Parameters:
 <div align="center">[[images/distributions/rtaPareto.png]]</div>
 
 ### rtaStudent
-This function defines a _Student’s t-distribution_ in the selected cell. The Student’s t-distribution is a symmetrical, continuous probability distribution. Its shape is similar to that of the normal distribution, but Student’s t-distribution has heavier tails. It arises in a variety of statistical estimation problems with the goal to estimate an unknown parameter, such as a mean value, when observed data has additive errors and the population standard deviation of these errors is unknown. 
+This function defines a _Student's t-distribution_ in the selected cell. The Student's t-distribution is a symmetrical, continuous probability distribution. Its shape is similar to that of the normal distribution, but Student's t-distribution has heavier tails. It arises in a variety of statistical estimation problems with the goal to estimate an unknown parameter, such as a mean value, when observed data has additive errors and the population standard deviation of these errors is unknown. 
 
 Parameters:
-* _Degree of Freedom_ is a number one less than the number of independent sample measurements: given n independent measurements, there are n-1 degrees of freedom. As degree of freedom grows, the Student’s t-distribution approaches the normal distribution with mean 0 and variance 1.
+* _Degree of Freedom_ is a number one less than the number of independent sample measurements: given n independent measurements, there are n-1 degrees of freedom. As degree of freedom grows, the Student's t-distribution approaches the normal distribution with mean 0 and variance 1.
 
 <div align="center">[[images/distributions/rtaStudent.png]]</div>
 
@@ -259,7 +262,7 @@ All probability distributions can be classified as discrete probability distribu
 This section focuses on discrete probability distributions.  A discrete probability distribution represents a countable number of values.
 
 ### rtaBernoulli
-This function defines a _Bernoulli distributio_n in the selected cell. The Bernoulli distribution (sometimes called the “Yes-No” distribution) is a discrete, all-or-nothing probability distribution. With probability Probability, it takes on a value, _Impact_. With probability 1 – _Probability_, it takes on the value 0.
+This function defines a _Bernoulli distributio_n in the selected cell. The Bernoulli distribution (sometimes called the “Yes-No” distribution) is a discrete, all-or-nothing probability distribution. With probability Probability, it takes on a value, _Impact_. With probability 1 - _Probability_, it takes on the value 0.
 
 Parameters:
 * _Impact_ is numeric value of the impact of the Bernoulli distribution
