@@ -12,5 +12,7 @@ Argo leverages Excel's calculation dependency chain to create dynamic simulation
 # Resources
 
 - [Introduction](http://boozallen.github.io/argo)
-- [Installation Guide](https://github.com/boozallen/argo/wiki/Installation)
+- [Installation Guide](Installation)
 - [User Forum](https://groups.google.com/forum/#!forum/argo-users)
+- [Argo Functions Cheat Sheet](docs/Argo%20Function%20Cheat%20Sheet.pdf)
+- [Basic Simulation Model - Business Operating Cost Model](examples/Basic%20Simulation%20Example%20-%20Business%20Operating%20Cost%20Model.xlsx)
