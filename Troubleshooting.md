@@ -26,7 +26,11 @@ The **Argo-4.1.xll** file must remain in the same directory that contains its su
 ### Argo is disabled on Excel
 Follow the instructions [here](#comaddin-error-the-ribboncom-add-in-helper-required-by-add-in-argo-could-not-be-registered) to enable Argo.
 
-### Application Add-ins are disabled
+### Application add-ins are disabled
+1. Click the **File** tab, click **Options**, and then click the **Trust Center** category.
+2. Click **Trust Center Settings** and then click the **Add-ins** category.
+3. Make sure to **_uncheck_** the checkbox labelled "_Disable all Application Add-ins (may impair functionality)_".
+
 
 
 
