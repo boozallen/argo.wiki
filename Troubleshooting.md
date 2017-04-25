@@ -4,7 +4,7 @@
 
 This error will sometimes occur if the Argo add-in has been previously disabled. Follow these steps to re-enable Argo:
 1. Click the **File** tab, click **Options**, and then click the **Add-Ins** category.
-2. In the **Manage** dropdown box, select **Disabled Items**, and then click **Go...*.
+2. In the **Manage** dropdown box, select **Disabled Items**, and then click **Go...**.
 3. A list of disabled add-ins will be displayed. Select Argo and click **Enable**.
 
 ## Initialization [Error] DnaLibrary AutoOpen Error : TargetInvocationException - Exception has been thrown by the target of an invocation.
@@ -15,7 +15,7 @@ This error has a few different possible causes. The known causes are listed belo
 Please note that Argo will **_not_** launch correctly if you navigate inside the ZIP file and double click on the **Argo-4.1.xll** file. You must extract the Argo ZIP file before you can install Argo on Excel. For instructions on how to properly install Argo, please refer to the [installation guide](https://github.com/boozallen/argo/wiki/Installation).
 
 ### The Argo directory is missing files
-The **Argo-4.1.xll** file must remain in the same directory that contains its supporting files. Don't drag the **Argo-4.1.xll** file out by itself onto your desktop or in you documents folder. Pleasure ensure that your Argo folder contains the following files:
+The **Argo-4.1.xll** file must remain in the same directory that contains its supporting files. Don't drag the **Argo-4.1.xll** file out by itself onto your desktop or into your documents folder. Pleasure ensure that your Argo folder contains the following files:
 * Argo-4.1.xll
 * concrt140.dll
 * msvcp140.dll
