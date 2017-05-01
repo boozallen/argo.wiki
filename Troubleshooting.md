@@ -31,6 +31,15 @@ Follow the instructions [here](#comaddin-error-the-ribboncom-add-in-helper-requi
 2. Click **Trust Center Settings** and then click the **Add-ins** category.
 3. Make sure to **_uncheck_** the checkbox labelled "_Disable all Application Add-ins (may impair functionality)_".
 
+### Files downloaded from the internet are blocked by Windows Group Policies
+Windows Group Policies on your computer may be configured to automatically block certain files downloaded from the internet. To unblock these files:
 
+1. For _EVERY_ file in the Argo directory, right-click the file and then click **Properties**.
+2. Near the bottom of the **General** tab, click the **Unblock** checkbox.
+3. Click **Apply** at the bottom.
 
+Alternatively you can unblock the zip file by following the above instructions before extracting it, and then all extracted files will also be unblocked.
 
+<div align="center">[[images/troubleshooting/UnblockMarkOfWeb.png]]</div>
+
+Please note that if you downloaded the Argo zip file from the internet and you do not see the option to unblock the file when initially right-clicking the zip and selecting **Properties** then your organization's IT policies may have disabled the option to unblock files downloaded from the internet.
