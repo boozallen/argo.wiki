@@ -38,7 +38,7 @@ Windows Group Policies on your computer may be configured to automatically block
 2. Near the bottom of the **General** tab, click the **Unblock** checkbox.
 3. Click **Apply** at the bottom.
 
-Alternatively you can unblock the zip file by following the above instructions before extracting it, and then all extracted files will also be unblocked.
+Alternatively you can unblock the Argo zip file by following the above instructions before extracting it, and then all extracted files will also be unblocked.
 
 <div align="center">[[images/troubleshooting/UnblockMarkOfWeb.png]]</div>
 
