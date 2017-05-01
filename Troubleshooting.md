@@ -9,6 +9,10 @@ This error will sometimes occur if the Argo add-in has been previously disabled.
 
 ## Initialization [Error] DnaLibrary AutoOpen Error : TargetInvocationException - Exception has been thrown by the target of an invocation.
 
+Please update to the latest version of Argo.
+
+## System.IO.FileLoadException: Could not load file or assembly 'StatLib3' or one of its dependencies.
+
 This error has a few different possible causes. The known causes are listed below:
 
 ### Argo is attempting to launch within a ZIP file
