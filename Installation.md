@@ -16,7 +16,7 @@ Send an e-mail to [getargo@bah.com](mailto:getargo@bah.com) and you'll receive a
 ## Setup
 
 ### Extract Argo Files
-After clicking the download link, you will be directed to a download webpage on your web browser and your download will begin automatically. It will download a EXE file called "Argo-4.x.x-Setup.exe".  When the file finishes downloading, navigate to the EXE file, and double-click it. This will display the prompt shown below:
+After clicking the download link, you will be directed to a download webpage on your web browser and your download will begin automatically. It will download a EXE file called "Argo-4.1.3-Setup.exe".  When the file finishes downloading, navigate to the EXE file, and double-click it. This will display the prompt shown below:
 
 <div align="center">[[images/install/SelfExtract.png]]</div>
 
@@ -41,7 +41,7 @@ You have now opened the Add-in manager, shown below.
 
 <div align="center">[[images/install/AddInsForm.png]]</div>
 
-The Add-in manager lists the current Excel Add-ins enabled on your computer. If you have a previous version of Argo enabled here, _please uncheck it now!_ Next click "Browse..." and navigate to the Argo-4.1 folder that you extracted earlier. Select the file "Argo-4.1.xll" and then click "OK".
+The Add-in manager lists the current Excel Add-ins enabled on your computer. If you have a previous version of Argo enabled here, _please uncheck it now!_ Next click "Browse..." and navigate to the Argo folder that you extracted earlier. Select the file "Argo-4.1.3.xll" and then click "OK".
 
 <div align="center">[[images/install/BrowseWindow.png]]</div>
 
