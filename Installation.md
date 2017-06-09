@@ -15,8 +15,15 @@ Send an e-mail to [getargo@bah.com](mailto:getargo@bah.com) and you'll receive a
 
 ## Setup
 
-### Extract ZIP File
-After clicking the download link, you will be directed to a download webpage on your web browser and your download will begin automatically. It will download a ZIP file called "Argo-4.1.zip".  When the ZIP file finishes downloading, navigate to the ZIP file, right-click it, and select "Extract All". This will display the prompt shown below:
+### Extract Argo Files
+After clicking the download link, you will be directed to a download webpage on your web browser and your download will begin automatically. It will download a EXE file called "Argo-4.x.x-Setup.exe".  When the file finishes downloading, navigate to the EXE file, and double-click it. This will display the prompt shown below:
+
+<div align="center">[[images/install/SelfExtract.png]]</div>
+
+Choose a directory and click OK to extract your files there. Remember this file-path for later.
+
+### Extract ZIP File (only if you have version 4.1.2 or earlier)
+It is recommended you download the current version and skip this step. If you are trying extract files from an earlier version, navigate the the folder that contains your ZIP file. It should be called "Argo-4.x.x.zip". Right-click the ZIP file and select "Extract All". This will display the prompt shown below:
 
 <div align="center">[[images/install/ExtractForm.png]]</div>
 
