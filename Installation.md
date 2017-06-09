@@ -16,7 +16,7 @@ Send an e-mail to [getargo@bah.com](mailto:getargo@bah.com) and you'll receive a
 ## Setup
 
 ### Extract Argo Files
-After clicking the download link, you will be directed to a download webpage on your web browser and your download will begin automatically. It will download a EXE file called "Argo-4.1.3-Setup.exe".  When the file finishes downloading, navigate to the EXE file, and double-click it. This will display the prompt shown below:
+After clicking the download link, you will be directed to a download webpage on your web browser and your download will begin automatically. It will download an EXE file called "Argo-4.1.3-Setup.exe".  When the file finishes downloading, navigate to the EXE file and double-click it. This will display the prompt shown below:
 
 <div align="center">[[images/install/SelfExtract.png]]</div>
 
