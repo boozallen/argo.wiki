@@ -5,7 +5,7 @@ This guide explains how to obtain and install Argo on Excel.
 
 * [Get Argo](#get-argo)
 * [Setup](#setup)
-   * [Extract ZIP file](#extract-zip-file)
+   * [Extract Argo Files](#extract-argo-files)
    * [Open Add-in Manager](#open-add-in-manager)
    * [Select and Load Argo](#select-and-load-argo)
    * [Successfully Loaded](#successfully-loaded)
@@ -22,7 +22,7 @@ After clicking the download link, you will be directed to a download webpage on 
 
 Choose a directory and click OK to extract your files there. Remember this file-path for later.
 
-### Extract ZIP File (only if you have version 4.1.2 or earlier)
+#### Extract ZIP File (only if you have version 4.1.2 or earlier)
 It is recommended you download the current version and skip this step. If you are trying extract files from an earlier version, navigate the the folder that contains your ZIP file. It should be called "Argo-4.x.x.zip". Right-click the ZIP file and select "Extract All". This will display the prompt shown below:
 
 <div align="center">[[images/install/ExtractForm.png]]</div>
