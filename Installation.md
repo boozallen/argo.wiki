@@ -11,7 +11,7 @@ This guide explains how to obtain and install Argo on Excel.
    * [Successfully Loaded](#successfully-loaded)
 
 ## Get Argo
-Send an e-mail to [getargo@bah.com](mailto:getargo@bah.com) and you'll receive an automatic response with a link to download Argo. If you don't see an email, please check your spam/junk folder.
+Visit https://github.com/boozallen/argo/releases to download the latest release. If you have a 64-bit version of Excel please ensure that you download the 64-bit version.
 
 ## Setup
 
